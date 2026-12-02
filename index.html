@@ -5,991 +5,832 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sourav Portfolio</title>
+  <title>Sourav Dey — Lead Android Developer</title>
+  <meta name="description" content="Sourav Dey is a Lead Android Developer at Cal AI. Native Android in Kotlin and Jetpack Compose with MVVM and Clean Architecture, plus React, Node.js and Firebase.">
+  <meta name="theme-color" content="#0a0c0b">
+  <meta property="og:title" content="Sourav Dey — Lead Android Developer">
+  <meta property="og:description" content="Native Android in Kotlin and Jetpack Compose. Lead Android Developer at Cal AI, previously Level SuperMind (Google Play Best App of 2023, India).">
+  <meta property="og:type" content="website">
 
-  <!--
-    - favicon
-  -->
   <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
 
-  <!--
-    - custom css link
-  -->
-  <link rel="stylesheet" href="./assets/css/style.css">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      root.classList.add('js-build');
+      setTimeout(function () { if (!window.__agents) root.classList.remove('js-build'); }, 5000);
+    })();
+  </script>
 
-  <!--
-    - google font link
-  -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css?v=4">
+  <noscript><style>.js-build [data-block] > *{visibility:visible!important;opacity:1!important}</style></noscript>
 </head>
 
 <body>
 
-  <!--
-    - #MAIN
-  -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true" data-progress></div>
 
-  <main>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Sourav Dey, back to top">
+      <span class="brand-mark">sd</span>
+      <span class="brand-path">sourav-dey<i>/</i>portfolio<i>/</i>index.html</span>
+    </a>
 
-    <!--
-      - #SIDEBAR
-    -->
+    <nav class="topnav" aria-label="Sections">
+      <a href="#about">about</a>
+      <a href="#work">work</a>
+      <a href="#showcase">showcase</a>
+      <a href="#projects">projects</a>
+      <a href="#stack">stack</a>
+      <a href="#contact">contact</a>
+    </nav>
 
-    <aside class="sidebar" data-sidebar>
+    <div class="session">
+      <ul class="presence" aria-hidden="true">
+        <li style="--c:var(--architect)">A</li>
+        <li style="--c:var(--pixel)">P</li>
+        <li style="--c:var(--scribe)">S</li>
+        <li style="--c:var(--forge)">F</li>
+        <li style="--c:var(--sentinel)">R</li>
+      </ul>
+      <span class="session-text" data-session-text>5 agents live</span>
+      <button class="pill-btn" type="button" data-session-btn hidden>skip build</button>
+      <a class="pill-btn pill-btn--solid" href="./assets/resume/Sourav_Resume.pdf" download="Sourav_Resume.pdf">resume ↓</a>
+    </div>
+  </header>
 
-      <div class="sidebar-info">
+  <div class="agents-layer" aria-hidden="true" data-agents-layer></div>
 
-        <figure class="avatar-box">
-          <img src="./assets/images/my-avatar.png" alt="Sourav Dey" width="80">
-        </figure>
+  <aside class="buildlog is-collapsed" aria-hidden="true" data-buildlog>
+    <button class="buildlog-head" type="button" data-buildlog-toggle tabindex="-1">
+      <span class="buildlog-dot"></span>
+      <span>build.log</span>
+      <em data-buildlog-count>0 events</em>
+    </button>
+    <ol class="buildlog-list" data-buildlog-list></ol>
+  </aside>
 
-        <div class="info-content">
-          <h1 class="name" title="Sourav Dey">Sourav Dey</h1>
+  <main id="top">
 
-          <p class="title">Lead Android Developer</p>
+    <!-- HERO -->
+    <section class="zone hero" id="hero" data-zone="hero" data-name="section#hero">
+      <div class="wrap hero-grid">
+
+        <div class="hero-copy">
+          <p class="kicker" data-type data-name="p.kicker"><span class="kicker-dot"></span>Lead Android Developer · Cal AI</p>
+          <h1 class="hero-name" data-type data-cps="42" data-name="h1.name">Sourav Dey</h1>
+          <p class="hero-tag" data-type data-name="p.tagline">I build native Android apps in Kotlin and Jetpack Compose, and the full-stack pieces around them.</p>
+
+          <ul class="hero-meta" data-block="forge" data-name="ul.meta">
+            <li>Bengaluru, India</li>
+            <li>~5 yrs professional</li>
+            <li>US-based product team</li>
+          </ul>
+
+          <div class="hero-cta" data-block="forge" data-name="div.cta">
+            <a class="btn btn-primary" href="#contact">Say hello</a>
+            <a class="btn" href="https://www.linkedin.com/in/souravdey19" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a class="btn" href="https://github.com/Sourav19o7" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
         </div>
 
-        <button class="info_more-btn" data-sidebar-btn>
-          <span>Show Contacts</span>
-
-          <ion-icon name="chevron-down"></ion-icon>
-        </button>
-
-      </div>
-
-      <div class="sidebar-info_more">
-
-        <div class="separator"></div>
-
-        <ul class="contacts-list">
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Email</p>
-
-              <a href="mailto:sourav.dey0147@gmail.com" class="contact-link">sourav.dey0147@gmail.com</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Phone</p>
-
-              <a href="tel:+917715967797" class="contact-link">+91 7715967797</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="calendar-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Birthday</p>
-
-              <time datetime="2001-07-19">July 19, 2001</time>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Location</p>
-
-              <address>Bangalore, Karnataka, India</address>
-            </div>
-
-          </li>
-
-        </ul>
-
-        <div class="separator"></div>
-
-        <ul class="social-list">
-
-          <li class="social-item">
-            <a href="https://github.com/Sourav19o7" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
-              <ion-icon name="logo-github"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://www.linkedin.com/in/souravdey19" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
-              <ion-icon name="logo-linkedin"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="mailto:sourav.dey0147@gmail.com" class="social-link" aria-label="Email">
-              <ion-icon name="mail-outline"></ion-icon>
-            </a>
-          </li>
-
-        </ul>
-
-      </div>
-
-    </aside>
-
-
-
-
-
-    <!--
-      - #main-content
-    -->
-
-    <div class="main-content">
-
-      <!--
-        - #NAVBAR
-      -->
-
-      <nav class="navbar">
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link>About</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Portfolio</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Contact</button>
-          </li>
-
-        </ul>
-
-      </nav>
-
-
-
-
-
-      <!--
-        - #ABOUT
-      -->
-
-      <article class="about  active" data-page="about">
-
-        <header>
-          <h2 class="h2 article-title">About me</h2>
-        </header>
-
-        <section class="about-text">
-          <p>
-            I'm a Lead Android Developer at <strong>Cal AI</strong>, crafting high-quality mobile applications with a
-            focus on collaboration and technical precision. A Computer Science graduate from
-            <strong>Heritage Institute of Technology</strong>, I bring expertise across Android as well as the
-            MERN stack — React.js, Node.js, and Express.js.
-          </p>
-
-          <p>
-            Previously, I led Android development at <strong>Level SuperMind</strong>, contributing to an app
-            recognized as the Best App of 2023 in India, where I raised crash-free users from 87% to 97% and
-            translated design into polished, reliable releases. Alongside my core roles I've taken on freelance and
-            volunteer work — building AI-driven shop-floor intelligence at <strong>Rezinix</strong> and leading
-            technology for the <strong>Jarurat Care Foundation</strong>, a nonprofit supporting cancer patients and
-            research. I'm driven to innovate and enhance user experiences through impactful mobile development.
-          </p>
-        </section>
-
-
-        <!--
-          - service
-        -->
-
-        <section class="service">
-
-          <h3 class="h3 service-title">What I'm Doing</h3>
-
-          <ul class="service-list">
-
-            <li class="service-item">
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-design.svg" alt="design icon" width="40">
-              </div>
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Android Architecture & Performance</h4>
-                <p class="service-item-text">
-                  Architected modular Android apps with Jetpack Compose & MVVM, cutting build times by 40% and crash
-                  rates by 30% in an award-winning app.
-                </p>
-              </div>
-            </li>
-
-            <li class="service-item">
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
-              </div>
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Backend & API Engineering</h4>
-                <p class="service-item-text">
-                  Designed and maintained RESTful APIs and auth systems for healthcare and proxy platforms, saving
-                  15+ hrs/week via automation.
-                </p>
-              </div>
-            </li>
-
-            <li class="service-item">
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-app.svg" alt="mobile app icon" width="40">
-              </div>
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Cloud & CI/CD Automation</h4>
-                <p class="service-item-text">
-                  Managed AWS services (EC2, Lambda, S3), Supabase, Docker, and GitHub Actions pipelines—accelerating
-                  release cycles by up to 50%.
-                </p>
-              </div>
-            </li>
-
-            <li class="service-item">
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-photo.svg" alt="camera icon" width="40">
-              </div>
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Developer Productivity & Mentorship</h4>
-                <p class="service-item-text">
-                  Streamlined team workflows—refining JIRA/GitHub processes and mentoring peers to boost efficiency and
-                  maintain deployment quality.
-                </p>
-              </div>
-            </li>
-
-          </ul>
-
-        </section>
-
-
-        <!--
-          - tech stack
-        -->
-
-        <section class="stack-section">
-
-          <p class="term-label">Tech Stack</p>
-
-          <ul class="stack-grid">
-            <li class="stack-badge"><b>Kotlin</b></li>
-            <li class="stack-badge">Jetpack Compose</li>
-            <li class="stack-badge">Android SDK</li>
-            <li class="stack-badge"><b>Node.js</b></li>
-            <li class="stack-badge">Express</li>
-            <li class="stack-badge"><b>Python</b></li>
-            <li class="stack-badge">React</li>
-            <li class="stack-badge">TypeScript</li>
-            <li class="stack-badge"><b>AWS</b></li>
-            <li class="stack-badge">SageMaker</li>
-            <li class="stack-badge">MongoDB</li>
-            <li class="stack-badge">Docker</li>
-            <li class="stack-badge">Supabase</li>
-            <li class="stack-badge">XGBoost</li>
-            <li class="stack-badge">OCR</li>
-            <li class="stack-badge">CI / CD</li>
-          </ul>
-
-        </section>
-
-
-        <!--
-          - stats
-        -->
-
-        <section class="stats-section">
-
-          <p class="term-label">By the Numbers</p>
-
-          <ul class="stats-row">
-            <li class="stat-card">
-              <p class="stat-num">3+</p>
-              <p class="stat-label">years shipping</p>
-            </li>
-            <li class="stat-card">
-              <p class="stat-num">40+</p>
-              <p class="stat-label">public repos</p>
-            </li>
-            <li class="stat-card">
-              <p class="stat-num">97%</p>
-              <p class="stat-label">crash-free users</p>
-            </li>
-            <li class="stat-card">
-              <p class="stat-num">#1</p>
-              <p class="stat-label">best app 2023 · IN</p>
-            </li>
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #RESUME
-      -->
-
-      <article class="resume" data-page="resume">
-
-        <header class="resume-header">
-          <h2 class="h2 article-title">Resume</h2>
-          <a href="./assets/resume/Sourav_Resume.pdf" download="Sourav_Resume.pdf" class="resume-download-btn">
-            Download Resume
-          </a>
-        </header>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Experience</h3>
+        <aside class="hero-side">
+          <div class="slot" data-slot>
+            <figure class="frame" data-drag data-name="img.avatar">
+              <img src="./assets/images/my-avatar.png" alt="Portrait of Sourav Dey" width="200" height="196">
+              <i class="h h-tl"></i><i class="h h-tr"></i><i class="h h-bl"></i><i class="h h-br"></i>
+              <figcaption class="frame-dim">my-avatar.png · 200 × 196</figcaption>
+            </figure>
           </div>
 
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Lead Android Developer — Cal AI</h4>
-              <span>2025 — Present · Bangalore, India</span>
-              <p class="timeline-text">
-                Building high-quality mobile applications, leveraging expertise across Android and the MERN stack
-                (React.js, Node.js, Express.js) with a focus on collaboration and technical precision.
-              </p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Lead Android Developer — Level SuperMind</h4>
-              <span>Sep 2022 — Nov 2024 · Mumbai, India</span>
-              <p class="timeline-text">
-                Led Android development for an app recognized as the Best App of 2023 in India. Decreased the crash
-                rate significantly — from 87% to 97% crash-free users — resolved bugs, translated Figma designs into
-                production UI, and worked closely with the backend team to integrate APIs.
-              </p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Freelance AI &amp; Full-Stack Engineer — Rezinix</h4>
-              <span>Freelance</span>
-              <p class="timeline-text">
-                Building AI-powered shop-floor intelligence for jewelry quality control — XRF rejection prediction on
-                AWS SageMaker, OCR pipelines, ERP integrations, and BIS compliance.
-              </p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Android Developer — Pinco</h4>
-              <span>Mar 2023 — Oct 2023 · Freelance</span>
-              <p class="timeline-text">
-                Built the entire front end of Pinco, an interview-preparation platform helping students succeed in
-                placements. Shipped independently and published to the Google Play Store.
-              </p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Technical Lead — Jarurat Care Foundation</h4>
-              <span>Sep 2024 — Oct 2024 · Mumbai, India</span>
-              <p class="timeline-text">
-                Led a team on a meaningful initiative supporting cancer patients and research for the nonprofit
-                (jarurat.care).
-              </p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Technical Auditor — Jumboking</h4>
-              <span>Feb 2024 — Mar 2024 · Mumbai, India</span>
-              <p class="timeline-text">
-                Short-term technical audit engagement reviewing systems and processes.
-              </p>
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Education</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Bachelor's, Computer Science</h4>
-              <span>Heritage Institute of Technology · 2019 — 2023</span>
-              <p class="timeline-text">
-                Studied core computer science — algorithms, data structures, and software engineering — building the
-                foundation for mobile app development.
-              </p>
-            </li>
-
-            <li class="timeline-item">
-              <h4 class="h4 timeline-item-title">Class 12th, CBSE (Science)</h4>
-              <span>DAV Koylanagar, Dhanbad · 2017</span>
-              <p class="timeline-text">
-                Higher-secondary education in the science stream, with a focus on mathematics and computing.
-              </p>
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="skill">
-
-          <h3 class="h3 skills-title">My skills</h3>
-
-          <ul class="skills-list content-card">
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Android · Kotlin · Jetpack Compose</h5>
-                <data value="90">90%</data>
-              </div>
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 90%;"></div>
-              </div>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">MERN · Node.js · Express · React</h5>
-                <data value="85">85%</data>
-              </div>
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 85%;"></div>
-              </div>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">AI / ML · SageMaker · XGBoost · OCR</h5>
-                <data value="80">80%</data>
-              </div>
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 80%;"></div>
-              </div>
-            </li>
-
-            <li class="skills-item">
-              <div class="title-wrapper">
-                <h5 class="h5">Cloud &amp; Frontend · AWS · React · TypeScript</h5>
-                <data value="80">80%</data>
-              </div>
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 80%;"></div>
-              </div>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-      <!--
-        - #PORTFOLIO
-      -->
-
-      <article class="portfolio" data-page="portfolio">
-
-        <header>
-          <h2 class="h2 article-title">Portfolio</h2>
-        </header>
-
-        <section class="projects">
-
-          <ul class="filter-list">
-
-            <li class="filter-item">
-              <button class="active" data-filter-btn>All</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>AI / ML</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Applications</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Web development</button>
-            </li>
-
-          </ul>
-
-          <div class="filter-select-box">
-
-            <button class="filter-select" data-select>
-
-              <div class="select-value" data-selecct-value>Select category</div>
-
-              <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
-              </div>
-
-            </button>
-
-            <ul class="select-list">
-
-              <li class="select-item">
-                <button data-select-item>All</button>
+          <div class="roster" data-block="architect" data-name="aside.build-crew">
+            <h2 class="roster-title">Build crew <span>5 agents · portfolio.build</span></h2>
+            <ul class="roster-list">
+              <li class="roster-row" data-agent-row="architect" style="--c:var(--architect)">
+                <span class="r-dot"></span>
+                <span class="r-who"><b>Architect</b><small>plans &amp; scaffolds</small></span>
+                <span class="r-status">waiting</span>
+                <span class="r-eq"><i></i><i></i><i></i></span>
               </li>
-
-              <li class="select-item">
-                <button data-select-item>AI / ML</button>
+              <li class="roster-row" data-agent-row="pixel" style="--c:var(--pixel)">
+                <span class="r-dot"></span>
+                <span class="r-who"><b>Pixel</b><small>places visuals</small></span>
+                <span class="r-status">waiting</span>
+                <span class="r-eq"><i></i><i></i><i></i></span>
               </li>
-
-              <li class="select-item">
-                <button data-select-item>Applications</button>
+              <li class="roster-row" data-agent-row="scribe" style="--c:var(--scribe)">
+                <span class="r-dot"></span>
+                <span class="r-who"><b>Scribe</b><small>writes the copy</small></span>
+                <span class="r-status">waiting</span>
+                <span class="r-eq"><i></i><i></i><i></i></span>
               </li>
-
-              <li class="select-item">
-                <button data-select-item>Web development</button>
+              <li class="roster-row" data-agent-row="forge" style="--c:var(--forge)">
+                <span class="r-dot"></span>
+                <span class="r-who"><b>Forge</b><small>implements blocks</small></span>
+                <span class="r-status">waiting</span>
+                <span class="r-eq"><i></i><i></i><i></i></span>
               </li>
-
+              <li class="roster-row" data-agent-row="sentinel" style="--c:var(--sentinel)">
+                <span class="r-dot"></span>
+                <span class="r-who"><b>Sentinel</b><small>reviews &amp; ships</small></span>
+                <span class="r-status">waiting</span>
+                <span class="r-eq"><i></i><i></i><i></i></span>
+              </li>
             </ul>
-
           </div>
-
-          <ul class="project-list">
-
-            <li class="project-item  active" data-filter-item data-category="ai / ml">
-              <a href="https://github.com/Sourav19o7/maestrade" target="_blank" rel="noopener">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="logo-github"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/projects/maestrade-shot.png" alt="Maestrade" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Maestrade</h3>
-
-                <p class="project-category">Control surface for AI trading agents</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="ai / ml">
-              <a href="https://github.com/Sourav19o7/mesh-segmentor" target="_blank" rel="noopener">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="logo-github"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/projects/mesh-segmentor.png" alt="Mesh Segmentor" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Mesh Segmentor</h3>
-
-                <p class="project-category">3D jewelry segmentation SaaS on AWS</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="ai / ml">
-              <a href="https://github.com/Sourav19o7/poker-advisor" target="_blank" rel="noopener">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="logo-github"></ion-icon>
-                  </div>
-
-                  <img class="shot-tall" src="./assets/images/projects/poker-advisor-shot.png" alt="Poker Advisor" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Poker Advisor</h3>
-
-                <p class="project-category">Monte Carlo Texas Hold'em advisor</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="ai / ml">
-              <a href="https://github.com/Sourav19o7/impactscore" target="_blank" rel="noopener">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="logo-github"></ion-icon>
-                  </div>
-
-                  <img class="shot-tall" src="./assets/images/projects/impactscore-shot.png" alt="ImpactScore" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">ImpactScore</h3>
-
-                <p class="project-category">AI speech analysis with Claude</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="ai / ml">
-              <a href="https://github.com/Sourav19o7/polymarket-kalshi-arb" target="_blank" rel="noopener">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="logo-github"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/projects/polymarket-kalshi-arb-shot.svg" alt="Polymarket–Kalshi Arb" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Polymarket–Kalshi Arb</h3>
-
-                <p class="project-category">Cross-platform arbitrage detector</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="ai / ml">
-              <a href="https://github.com/Sourav19o7/ppe-detector" target="_blank" rel="noopener">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="logo-github"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/projects/ppe-detector.png" alt="PPE Detector" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">PPE Detector</h3>
-
-                <p class="project-category">YOLOv8 safety + face recognition</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="ai / ml">
-              <a href="https://github.com/Sourav19o7/butters-bf" target="_blank" rel="noopener">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="logo-github"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/projects/butters-bf.png" alt="Butters BF" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Butters BF</h3>
-
-                <p class="project-category">Real-time dog behavior vision AI</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="ai / ml">
-              <a href="https://github.com/Sourav19o7/influencer_persona_scrapper" target="_blank" rel="noopener">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="logo-github"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/projects/influencer_persona_scrapper.png" alt="Influencer Persona Scraper" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Persona Scraper</h3>
-
-                <p class="project-category">Social scraper for AI persona datasets</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="ai / ml">
-              <a href="https://github.com/Sourav19o7/Cassie" target="_blank" rel="noopener">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="logo-github"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/projects/Cassie.png" alt="Cassie" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Cassie</h3>
-
-                <p class="project-category">macOS CLI powered by Claude Haiku</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="https://github.com/Sourav19o7/zenvest-android" target="_blank" rel="noopener">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="logo-github"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/projects/zenvest-android.png" alt="Zenvest" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Zenvest</h3>
-
-                <p class="project-category">AI finance app for gig workers</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="https://github.com/Sourav19o7/MirrorPlay" target="_blank" rel="noopener">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="logo-github"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/projects/MirrorPlay.png" alt="MirrorPlay" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">MirrorPlay</h3>
-
-                <p class="project-category">AI conflict-resolution platform</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="https://github.com/Sourav19o7/Hospi-Agent-Server" target="_blank" rel="noopener">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="logo-github"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/projects/Hospi-Agent-Server.png" alt="Hospi-Agent" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Hospi-Agent</h3>
-
-                <p class="project-category">Hospital management backend</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="https://github.com/Sourav19o7/read-buddy" target="_blank" rel="noopener">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="logo-github"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/projects/read-buddy.png" alt="Read Buddy" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Read Buddy</h3>
-
-                <p class="project-category">Full-stack TypeScript reading app</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="https://panchang-fe.vercel.app" target="_blank" rel="noopener">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="open-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/projects/Panchang-fe.png" alt="Panchang" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Panchang</h3>
-
-                <p class="project-category">Live · Hindu calendar &amp; puja app</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="https://type-racer-ho3m.onrender.com/" target="_blank" rel="noopener">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="open-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/projects/Type-Racer-shot.png" alt="Type Racer" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Type Racer</h3>
-
-                <p class="project-category">Live · Multiplayer typing race</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="https://code-share-beige.vercel.app" target="_blank" rel="noopener">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="open-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/projects/Code-Share.png" alt="Code Share" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Code Share</h3>
-
-                <p class="project-category">Live · Minimalist code sharing</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="https://solo-levelling.vercel.app" target="_blank" rel="noopener">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="open-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/projects/Solo-levelling.png" alt="Solo Levelling" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Solo Levelling</h3>
-
-                <p class="project-category">Live · Personality quiz app</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="https://github.com/Sourav19o7/Job-Applier" target="_blank" rel="noopener">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="logo-github"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/projects/Job-Applier.png" alt="Job Applier" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Job Applier</h3>
-
-                <p class="project-category">Automated job-application tool</p>
-
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-
-      <!--
-        - #CONTACT
-      -->
-
-      <article class="contact" data-page="contact">
-
-        <header>
-          <h2 class="h2 article-title">Contact</h2>
+        </aside>
+
+      </div>
+
+      <div class="marquee" data-block="forge" data-name="ul.marquee" aria-hidden="true">
+        <div class="marquee-in"><ul class="marquee-track"><li>Kotlin</li><li>Jetpack Compose</li><li>Coroutines &amp; Flow</li><li>MVVM</li><li>Clean Architecture</li><li>Firebase</li><li>Play releases</li><li>TypeScript</li><li>React</li><li>Node.js</li><li>Supabase</li><li>AWS</li><li>Python</li><li>CI / CD</li><li>Kotlin</li><li>Jetpack Compose</li><li>Coroutines &amp; Flow</li><li>MVVM</li><li>Clean Architecture</li><li>Firebase</li><li>Play releases</li><li>TypeScript</li><li>React</li><li>Node.js</li><li>Supabase</li><li>AWS</li><li>Python</li><li>CI / CD</li></ul></div>
+      </div>
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="zone section" id="about" data-zone="about" data-name="section#about">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="sec-idx"><span>01</span> / about.md
+            <span class="status"><i></i><b class="s-building">building</b><b class="s-shipped">shipped</b></span>
+          </p>
+          <h2 class="sec-title" data-type data-name="h2.title">About</h2>
         </header>
 
-        <section class="mapbox" data-mapbox>
-          <figure>
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15084.594119546166!2d72.8104395930191!3d18.994913888733137!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7ce3b3f34a5a3%3A0xa4b77b4bf738e2e7!2sWorli%2C%20Mumbai%2C%20Maharashtra%20400018!5e0!3m2!1sen!2sin!4v1710155000000!5m2!1sen!2sin"
-              width="400" height="300" loading="lazy"></iframe>
-          </figure>
-        </section>
+        <div class="about-grid">
+          <p class="about-text" data-type data-cps="420" data-name="p.about">
+            Android developer with about 5 years of professional experience, currently Lead Android Developer at
+            <mark data-pick>Cal AI</mark>, working with a US-based consumer product team. I build native Android in
+            <mark data-pick>Kotlin and Jetpack Compose</mark> with MVVM and Clean Architecture, and also work across React,
+            React Native, Node.js/TypeScript and Firebase. Before Cal AI I grew from intern to Lead Android Developer at
+            Level SuperMind, whose app won <mark data-pick>Google Play's Best App of 2023 in India</mark>.
+          </p>
 
-        <section class="contact-form">
+          <div class="card facts" data-block="forge" data-name="dl.facts">
+            <dl>
+              <div><dt>now</dt><dd>Lead Android Developer, Cal AI</dd></div>
+              <div><dt>before</dt><dd>Level SuperMind · intern → lead</dd></div>
+              <div><dt>base</dt><dd>Greater Bengaluru Area</dd></div>
+              <div><dt>studied</dt><dd>Bachelor's in Computer Science, Heritage Institute of Technology</dd></div>
+              <div><dt>focus</dt><dd>Kotlin · Compose · MVVM · Clean Architecture</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
 
-          <h3 class="h3 form-title">Contact Form</h3>
 
-          <form action="https://formsubmit.co/sourav.dey0147@gmail.com" method="POST" class="form" data-form>
+    <!-- IMPACT -->
+    <section class="zone section" id="impact" data-zone="impact" data-name="section#impact">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="sec-idx"><span>02</span> / impact.log
+            <span class="status"><i></i><b class="s-building">building</b><b class="s-shipped">shipped</b></span>
+          </p>
+          <h2 class="sec-title" data-type data-name="h2.title">Numbers from shipped work</h2>
+        </header>
 
-            <div class="input-wrapper">
-              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
+        <ul class="stats">
+          <li data-block="forge" data-name="stat/crash-anr"><div class="stat">
+            <p class="stat-num" data-count="30" data-suffix="%">30%</p>
+            <p class="stat-label">lower Android crash and ANR rates through systematic refactoring</p>
+            <p class="stat-src">Level SuperMind</p>
+          </div></li>
+          <li data-block="forge" data-name="stat/build-speed"><div class="stat">
+            <p class="stat-num" data-count="40" data-suffix="%">40%</p>
+            <p class="stat-label">faster builds by modularizing the codebase and tuning Gradle</p>
+            <p class="stat-src">Level SuperMind</p>
+          </div></li>
+          <li data-block="forge" data-name="stat/compose"><div class="stat">
+            <p class="stat-num" data-count="20" data-suffix="K+">20K+</p>
+            <p class="stat-label">lines moved from an XML monolith to Jetpack Compose with Clean Architecture</p>
+            <p class="stat-src">Level SuperMind</p>
+          </div></li>
+          <li data-block="forge" data-name="stat/releases"><div class="stat">
+            <p class="stat-num" data-count="200" data-suffix="+">200+</p>
+            <p class="stat-label">successful updates deployed to Google Play</p>
+            <p class="stat-src">Level SuperMind</p>
+          </div></li>
+          <li data-block="forge" data-name="stat/crash-free"><div class="stat">
+            <p class="stat-num" data-count="97" data-suffix="%">97%</p>
+            <p class="stat-label">crash-free users, up from 87% while I was an intern</p>
+            <p class="stat-src">Level SuperMind</p>
+          </div></li>
+          <li data-block="forge" data-name="stat/best-app"><div class="stat">
+            <p class="stat-num" data-count="1" data-prefix="#">#1</p>
+            <p class="stat-label">Google Play Best App of 2023 in India, on the Level app</p>
+            <p class="stat-src">Level SuperMind</p>
+          </div></li>
+        </ul>
+      </div>
+    </section>
 
-              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
+
+    <!-- EXPERIENCE -->
+    <section class="zone section" id="work" data-zone="work" data-name="section#work">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="sec-idx"><span>03</span> / experience.git
+            <span class="status"><i></i><b class="s-building">building</b><b class="s-shipped">shipped</b></span>
+          </p>
+          <h2 class="sec-title" data-type data-name="h2.title">Where the commits came from</h2>
+        </header>
+
+        <ol class="log">
+
+          <li data-block="forge" data-name="work/cal-ai">
+            <span class="node node--head"></span>
+            <article class="card commit">
+              <div class="commit-head"><code class="hash hash--head">HEAD → main</code><time>Jul 2025 — Present</time></div>
+              <h3 class="commit-role">Lead Android Developer <span>@ Cal AI</span></h3>
+              <p class="commit-where">Remote · California, US team</p>
+              <p>Leading Android development on Cal AI's mass-market calorie-tracking app with a US-based consumer product team.</p>
+              <ul class="tags"><li>Kotlin</li><li>Android Framework</li><li>Jetpack Compose</li></ul>
+            </article>
+          </li>
+
+          <li data-block="forge" data-name="work/level-supermind">
+            <span class="node"></span>
+            <article class="card commit">
+              <div class="commit-head"><code class="hash">c41e9a7</code><time>Aug 2022 — Jul 2025 · 3 yrs</time></div>
+              <h3 class="commit-role">Level SuperMind <span>Mumbai · on-site</span></h3>
+              <p class="commit-where">Intern → Android Developer → Lead Android Developer</p>
+              <ol class="steps">
+                <li><b>Android Developer intern</b><span>Aug 2022 — Feb 2023</span></li>
+                <li><b>Android Developer</b><span>Mar 2023 — Nov 2024</span></li>
+                <li><b>Lead Android Developer</b><span>Jul 2024 — Jul 2025</span></li>
+              </ol>
+              <ul class="diff">
+                <li>Reduced app crash and ANR rates by 30% through systematic refactoring.</li>
+                <li>Improved build speed by 40% by modularizing the codebase and optimizing the Gradle setup.</li>
+                <li>Migrated 20K+ lines from an XML-based monolith to Jetpack Compose with Clean Architecture.</li>
+                <li>Deployed 200+ successful updates on Google Play.</li>
+                <li>Lifted crash-free users from 87% to 97% as an intern, while translating Figma designs to XML and integrating APIs with the backend team.</li>
+                <li>Built on Level, which won Google Play's Best App of 2023 in India.</li>
+              </ul>
+              <ul class="tags"><li>Android SDK</li><li>Jetpack Compose</li><li>Clean Architecture</li><li>Firebase</li></ul>
+            </article>
+          </li>
+
+          <li data-block="forge" data-name="work/rezinix">
+            <span class="node"></span>
+            <article class="card commit">
+              <div class="commit-head"><code class="hash">7be02d5</code><time>Freelance</time></div>
+              <h3 class="commit-role">AI &amp; Full-Stack Engineer <span>@ Rezinix</span></h3>
+              <p>Building AI-powered shop-floor intelligence for jewelry quality control: XRF rejection prediction on AWS SageMaker, OCR pipelines, ERP integrations, and BIS compliance.</p>
+              <ul class="tags"><li>AWS SageMaker</li><li>XGBoost</li><li>OCR</li><li>Python</li></ul>
+            </article>
+          </li>
+
+          <li data-block="forge" data-name="work/jarurat">
+            <span class="node"></span>
+            <article class="card commit">
+              <div class="commit-head"><code class="hash">9d3f1b8</code><time>Jul 2024 — Sep 2024</time></div>
+              <h3 class="commit-role">Technical Lead <span>@ Jarurat Care Foundation</span></h3>
+              <p class="commit-where">Remote · Mumbai</p>
+              <ul class="diff">
+                <li>Led a 7-member team to deliver a full-stack healthcare platform with a Svelte frontend and MERN backend.</li>
+                <li>Ran code reviews that improved code quality and reduced bugs by 30%, working in Agile sprints with cross-functional teams.</li>
+              </ul>
+              <ul class="tags"><li>Svelte</li><li>MongoDB</li><li>Express</li><li>Node.js</li><li><a href="https://www.jarurat.care" target="_blank" rel="noopener">jarurat.care ↗</a></li></ul>
+            </article>
+          </li>
+
+          <li data-block="forge" data-name="work/jumboking">
+            <span class="node"></span>
+            <article class="card commit">
+              <div class="commit-head"><code class="hash">e5a7c40</code><time>Feb 2024 — Mar 2024</time></div>
+              <h3 class="commit-role">Technical Auditor <span>@ Jumboking · freelance</span></h3>
+              <p>Short technical audit and software testing engagement for the Jumboking Burgers Android app.</p>
+              <ul class="tags"><li>Software Testing</li><li>Front-end</li></ul>
+            </article>
+          </li>
+
+          <li data-block="forge" data-name="work/pinco">
+            <span class="node"></span>
+            <article class="card commit">
+              <div class="commit-head"><code class="hash">2c88d16</code><time>Mar 2023 — Oct 2023</time></div>
+              <h3 class="commit-role">Android Developer <span>@ Pinco · freelance</span></h3>
+              <p>Built the entire front end of Pinco, an interview-preparation app that helps students succeed in placements, and shipped it independently to Google Play.</p>
+              <ul class="tags"><li>Android SDK</li><li>Kotlin</li><li><a href="https://play.google.com/store/apps/details?id=com.pinco.learn" target="_blank" rel="noopener">Google Play ↗</a></li></ul>
+            </article>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+
+    <!-- SHOWCASE -->
+    <section class="zone section" id="showcase" data-zone="showcase" data-name="section#showcase">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="sec-idx"><span>04</span> / showcase/
+            <span class="status"><i></i><b class="s-building">building</b><b class="s-shipped">shipped</b></span>
+          </p>
+          <h2 class="sec-title" data-type data-name="h2.title">Real screens from real products</h2>
+        </header>
+
+        <article class="stage" style="--accent:#ff7ac6" data-block="pixel" data-name="carousel/spandan">
+          <div class="stage-info">
+            <p class="stage-kicker">android · play store build</p>
+            <h3>Spandan Skills</h3>
+            <p>Programme discovery, registration and payment. A Kotlin and Jetpack Compose Android app, a Next.js admin portal for staff, and a Supabase backend.</p>
+            <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Supabase</li><li>Next.js admin</li></ul>
+            <dl class="stage-facts"><div><dt>25</dt><dd>designed screens</dd></div><div><dt>3</dt><dd>surfaces: app, admin, backend</dd></div></dl>
+          </div>
+          <div class="carousel carousel--phones" data-carousel data-autoplay="3400">
+            <div class="car-track" tabindex="0" aria-label="Spandan app screens">
+              <ul class="car-list">
+              <li class="car-slide">
+                <figure class="phone"><img src="./assets/images/showcase/spandan-1.jpg" alt="Spandan app: Welcome" width="618" height="1100" loading="lazy" decoding="async"><figcaption><b>01</b> Welcome</figcaption></figure>
+              </li>
+              <li class="car-slide">
+                <figure class="phone"><img src="./assets/images/showcase/spandan-2.jpg" alt="Spandan app: Find what you need" width="618" height="1100" loading="lazy" decoding="async"><figcaption><b>02</b> Find what you need</figcaption></figure>
+              </li>
+              <li class="car-slide">
+                <figure class="phone"><img src="./assets/images/showcase/spandan-3.jpg" alt="Spandan app: Programmes" width="618" height="1100" loading="lazy" decoding="async"><figcaption><b>03</b> Programmes</figcaption></figure>
+              </li>
+              <li class="car-slide">
+                <figure class="phone"><img src="./assets/images/showcase/spandan-4.jpg" alt="Spandan app: Programme detail" width="618" height="1100" loading="lazy" decoding="async"><figcaption><b>04</b> Programme detail</figcaption></figure>
+              </li>
+              <li class="car-slide">
+                <figure class="phone"><img src="./assets/images/showcase/spandan-5.jpg" alt="Spandan app: Review and pay" width="618" height="1100" loading="lazy" decoding="async"><figcaption><b>05</b> Review &amp; pay</figcaption></figure>
+              </li>
+              <li class="car-slide">
+                <figure class="phone"><img src="./assets/images/showcase/spandan-6.jpg" alt="Spandan app: My Spandan" width="618" height="1100" loading="lazy" decoding="async"><figcaption><b>06</b> My Spandan</figcaption></figure>
+              </li>
+              <li class="car-slide">
+                <figure class="phone"><img src="./assets/images/showcase/spandan-7.jpg" alt="Spandan app: Refer and earn" width="618" height="1100" loading="lazy" decoding="async"><figcaption><b>07</b> Refer &amp; earn</figcaption></figure>
+              </li>
+              <li class="car-slide">
+                <figure class="phone"><img src="./assets/images/showcase/spandan-8.jpg" alt="Spandan app: My referrals" width="618" height="1100" loading="lazy" decoding="async"><figcaption><b>08</b> My referrals</figcaption></figure>
+              </li>
+              </ul>
             </div>
+          <div class="car-ui">
+            <button class="car-btn" type="button" data-prev aria-label="Previous"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4.5 7 10l5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <button class="car-btn" type="button" data-next aria-label="Next"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7.5 4.5 5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <div class="car-dots" role="tablist"></div>
+            <span class="car-count"></span>
+          </div>
+          <i class="car-bar" aria-hidden="true"></i>
+          </div>
+        </article>
 
-            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
+        <article class="stage stage--flip" style="--accent:#38d5ff" data-block="pixel" data-name="carousel/youtube-studio">
+          <div class="stage-info">
+            <p class="stage-kicker">web · internal tool</p>
+            <h3>YouTube Studio</h3>
+            <p>Turns an approved topic into a finished, privately uploaded video for four faceless channels. AI agents do the work, a Next.js control dashboard keeps a human in charge.</p>
+            <ul class="tags"><li>TypeScript</li><li>Next.js</li><li>Remotion</li><li>AI agents</li></ul>
+            <dl class="stage-facts"><div><dt>4</dt><dd>channels run from one dashboard</dd></div><div><dt>1</dt><dd>human approval before upload</dd></div></dl>
+          </div>
+          <div class="carousel carousel--browser" data-carousel data-autoplay="3800">
+            <div class="car-track" tabindex="0" aria-label="YouTube Studio dashboard screens">
+              <ul class="car-list">
+              <li class="car-slide">
+                <figure class="browser">
+                  <div class="browser-bar"><i></i><i></i><i></i><span>studio/agents</span></div>
+                  <div class="browser-view"><img src="./assets/images/showcase/yt-agents.jpg" alt="YouTube Studio dashboard: AI agents" width="1600" height="1000" loading="lazy" decoding="async"></div>
+                  <figcaption><b>01</b> AI agents: every stage of the pipeline has an owner</figcaption>
+                </figure>
+              </li>
+              <li class="car-slide">
+                <figure class="browser">
+                  <div class="browser-bar"><i></i><i></i><i></i><span>studio/approvals</span></div>
+                  <div class="browser-view"><img src="./assets/images/showcase/yt-approval-inbox.jpg" alt="YouTube Studio dashboard: Approval inbox" width="1600" height="1000" loading="lazy" decoding="async"></div>
+                  <figcaption><b>02</b> Approval inbox: nothing uploads without a human yes</figcaption>
+                </figure>
+              </li>
+              <li class="car-slide">
+                <figure class="browser">
+                  <div class="browser-bar"><i></i><i></i><i></i><span>studio/costs</span></div>
+                  <div class="browser-view"><img src="./assets/images/showcase/yt-costs.jpg" alt="YouTube Studio dashboard: Costs" width="1600" height="1000" loading="lazy" decoding="async"></div>
+                  <figcaption><b>03</b> Costs: per-video and per-channel spend</figcaption>
+                </figure>
+              </li>
+              <li class="car-slide">
+                <figure class="browser">
+                  <div class="browser-bar"><i></i><i></i><i></i><span>studio/channels</span></div>
+                  <div class="browser-view"><img src="./assets/images/showcase/yt-channels.jpg" alt="YouTube Studio dashboard: Channels" width="1600" height="1000" loading="lazy" decoding="async"></div>
+                  <figcaption><b>04</b> Channels: four faceless channels, one control room</figcaption>
+                </figure>
+              </li>
+              <li class="car-slide">
+                <figure class="browser">
+                  <div class="browser-bar"><i></i><i></i><i></i><span>studio/finance</span></div>
+                  <div class="browser-view"><img src="./assets/images/showcase/yt-finance.jpg" alt="YouTube Studio dashboard: Finance" width="1600" height="1000" loading="lazy" decoding="async"></div>
+                  <figcaption><b>05</b> Finance: budgets and expense records</figcaption>
+                </figure>
+              </li>
+              <li class="car-slide">
+                <figure class="browser">
+                  <div class="browser-bar"><i></i><i></i><i></i><span>studio/audio</span></div>
+                  <div class="browser-view"><img src="./assets/images/showcase/yt-audio.jpg" alt="YouTube Studio dashboard: Audio and voice" width="1600" height="1000" loading="lazy" decoding="async"></div>
+                  <figcaption><b>06</b> Audio &amp; voice: generated narration</figcaption>
+                </figure>
+              </li>
+              <li class="car-slide">
+                <figure class="browser">
+                  <div class="browser-bar"><i></i><i></i><i></i><span>studio/experiments</span></div>
+                  <div class="browser-view"><img src="./assets/images/showcase/yt-experiments.jpg" alt="YouTube Studio dashboard: Experiments" width="1600" height="1000" loading="lazy" decoding="async"></div>
+                  <figcaption><b>07</b> Experiments: title and thumbnail A/B tests</figcaption>
+                </figure>
+              </li>
+              <li class="car-slide">
+                <figure class="browser">
+                  <div class="browser-bar"><i></i><i></i><i></i><span>studio/&#8984;k</span></div>
+                  <div class="browser-view"><img src="./assets/images/showcase/yt-command-palette.jpg" alt="YouTube Studio dashboard: Command palette" width="1600" height="1000" loading="lazy" decoding="async"></div>
+                  <figcaption><b>08</b> Command palette: jump anywhere</figcaption>
+                </figure>
+              </li>
+              </ul>
+            </div>
+          <div class="car-ui">
+            <button class="car-btn" type="button" data-prev aria-label="Previous"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4.5 7 10l5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <button class="car-btn" type="button" data-next aria-label="Next"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7.5 4.5 5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <div class="car-dots" role="tablist"></div>
+            <span class="car-count"></span>
+          </div>
+          <i class="car-bar" aria-hidden="true"></i>
+          </div>
+        </article>
 
-            <button class="form-btn" type="submit" disabled data-form-btn>
-              <ion-icon name="paper-plane"></ion-icon>
-              <span>Send Message</span>
-            </button>
+        <article class="stage stage--wide" style="--accent:#c8ff3d" data-block="pixel" data-name="carousel/more-shipped">
+          <div class="stage-info">
+            <p class="stage-kicker">ios · web · open source</p>
+            <h3>More things I shipped</h3>
+          </div>
+          <div class="carousel carousel--cards" data-carousel data-autoplay="3000">
+            <div class="car-track" tabindex="0" aria-label="More shipped projects">
+              <ul class="car-list">
+              <li class="car-slide">
+                <a class="gcard is-portrait" href="https://github.com/Sourav19o7/poker-advisor" target="_blank" rel="noopener">
+                  <div class="gcard-img"><img src="./assets/images/showcase/poker-1.jpg" alt="Poker Advisor: iOS · SwiftUI" loading="lazy" decoding="async"></div>
+                  <div class="gcard-body"><span>iOS · SwiftUI</span><h4>Poker Advisor <i>↗</i></h4><p>Monte Carlo equity engine behind a native dark UI.</p></div>
+                </a>
+              </li>
+              <li class="car-slide">
+                <a class="gcard is-portrait" href="https://github.com/Sourav19o7/poker-advisor" target="_blank" rel="noopener">
+                  <div class="gcard-img"><img src="./assets/images/showcase/poker-2.jpg" alt="Poker Advisor: iOS · verdict" loading="lazy" decoding="async"></div>
+                  <div class="gcard-body"><span>iOS · verdict</span><h4>Poker Advisor <i>↗</i></h4><p>Fold, call or raise, with the sizing and the math.</p></div>
+                </a>
+              </li>
+              <li class="car-slide">
+                <a class="gcard" href="https://github.com/Sourav19o7/impactscore" target="_blank" rel="noopener">
+                  <div class="gcard-img"><img src="./assets/images/showcase/impactscore-dashboard.jpg" alt="ImpactScore: Web · Claude" loading="lazy" decoding="async"></div>
+                  <div class="gcard-body"><span>Web · Claude</span><h4>ImpactScore <i>↗</i></h4><p>Record a talk, get an animated score and feedback.</p></div>
+                </a>
+              </li>
+              <li class="car-slide">
+                <a class="gcard" href="https://github.com/Sourav19o7/maestrade" target="_blank" rel="noopener">
+                  <div class="gcard-img"><img src="./assets/images/showcase/maestrade-overview.jpg" alt="Maestrade: Web · TypeScript" loading="lazy" decoding="async"></div>
+                  <div class="gcard-body"><span>Web · TypeScript</span><h4>Maestrade <i>↗</i></h4><p>Six trading-agent repos explained as animated flows.</p></div>
+                </a>
+              </li>
+              <li class="car-slide">
+                <a class="gcard" href="https://type-racer-ho3m.onrender.com/" target="_blank" rel="noopener">
+                  <div class="gcard-img"><img src="./assets/images/showcase/typeracer.jpg" alt="Type-Racer: Web · live" loading="lazy" decoding="async"></div>
+                  <div class="gcard-body"><span>Web · live</span><h4>Type-Racer <i>↗</i></h4><p>Real-time multiplayer typing races with WPM scoring.</p></div>
+                </a>
+              </li>
+              </ul>
+            </div>
+          <div class="car-ui">
+            <button class="car-btn" type="button" data-prev aria-label="Previous"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4.5 7 10l5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <button class="car-btn" type="button" data-next aria-label="Next"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7.5 4.5 5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <div class="car-dots" role="tablist"></div>
+            <span class="car-count"></span>
+          </div>
+          <i class="car-bar" aria-hidden="true"></i>
+          </div>
+        </article>
+      </div>
+    </section>
 
+    <!-- PROJECTS -->
+    <section class="zone section" id="projects" data-zone="projects" data-name="section#projects">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="sec-idx"><span>05</span> / projects/
+            <span class="status"><i></i><b class="s-building">building</b><b class="s-shipped">shipped</b></span>
+          </p>
+          <h2 class="sec-title" data-type data-name="h2.title">Side builds &amp; experiments</h2>
+        </header>
+
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button type="button" class="chip is-active" data-filter="all">All</button>
+          <button type="button" class="chip" data-filter="ai">AI / ML</button>
+          <button type="button" class="chip" data-filter="app">Applications</button>
+          <button type="button" class="chip" data-filter="web">Web</button>
+        </div>
+
+        <ul class="projects">
+
+          <li data-block="pixel" data-fast data-name="project/maestrade" data-cat="ai">
+            <a class="project" href="https://github.com/Sourav19o7/maestrade" target="_blank" rel="noopener">
+              <div class="shot"><img src="./assets/images/projects/maestrade-shot.png" alt="Maestrade" loading="lazy"></div>
+              <div class="project-body"><h3>Maestrade</h3><span class="badge">repo</span></div>
+              <p>Control surface for AI trading agents</p>
+            </a>
+          </li>
+
+          <li data-block="pixel" data-fast data-name="project/mesh-segmentor" data-cat="ai">
+            <a class="project" href="https://github.com/Sourav19o7/mesh-segmentor" target="_blank" rel="noopener">
+              <div class="shot"><img src="./assets/images/projects/mesh-segmentor.png" alt="Mesh Segmentor" loading="lazy"></div>
+              <div class="project-body"><h3>Mesh Segmentor</h3><span class="badge">repo</span></div>
+              <p>3D jewelry segmentation SaaS on AWS</p>
+            </a>
+          </li>
+
+          <li data-block="pixel" data-fast data-name="project/poker-advisor" data-cat="ai">
+            <a class="project" href="https://github.com/Sourav19o7/poker-advisor" target="_blank" rel="noopener">
+              <div class="shot"><img src="./assets/images/projects/poker-advisor-shot.png" alt="Poker Advisor" loading="lazy"></div>
+              <div class="project-body"><h3>Poker Advisor</h3><span class="badge">repo</span></div>
+              <p>Monte Carlo Texas Hold'em advisor</p>
+            </a>
+          </li>
+
+          <li data-block="pixel" data-fast data-name="project/impactscore" data-cat="ai">
+            <a class="project" href="https://github.com/Sourav19o7/impactscore" target="_blank" rel="noopener">
+              <div class="shot"><img src="./assets/images/projects/impactscore-shot.png" alt="ImpactScore" loading="lazy"></div>
+              <div class="project-body"><h3>ImpactScore</h3><span class="badge">repo</span></div>
+              <p>AI speech analysis with Claude</p>
+            </a>
+          </li>
+
+          <li data-block="pixel" data-fast data-name="project/polymarket-kalshi-arb" data-cat="ai">
+            <a class="project" href="https://github.com/Sourav19o7/polymarket-kalshi-arb" target="_blank" rel="noopener">
+              <div class="shot"><img src="./assets/images/projects/polymarket-kalshi-arb-shot.svg" alt="Polymarket–Kalshi Arb" loading="lazy"></div>
+              <div class="project-body"><h3>Polymarket–Kalshi Arb</h3><span class="badge">repo</span></div>
+              <p>Cross-platform arbitrage detector</p>
+            </a>
+          </li>
+
+          <li data-block="pixel" data-fast data-name="project/ppe-detector" data-cat="ai">
+            <a class="project" href="https://github.com/Sourav19o7/ppe-detector" target="_blank" rel="noopener">
+              <div class="shot"><img src="./assets/images/projects/ppe-detector.png" alt="PPE Detector" loading="lazy"></div>
+              <div class="project-body"><h3>PPE Detector</h3><span class="badge">repo</span></div>
+              <p>YOLOv8 safety + face recognition</p>
+            </a>
+          </li>
+
+          <li data-block="pixel" data-fast data-name="project/butters-bf" data-cat="ai">
+            <a class="project" href="https://github.com/Sourav19o7/butters-bf" target="_blank" rel="noopener">
+              <div class="shot"><img src="./assets/images/projects/butters-bf.png" alt="Butters BF" loading="lazy"></div>
+              <div class="project-body"><h3>Butters BF</h3><span class="badge">repo</span></div>
+              <p>Real-time dog behavior vision AI</p>
+            </a>
+          </li>
+
+          <li data-block="pixel" data-fast data-name="project/persona-scraper" data-cat="ai">
+            <a class="project" href="https://github.com/Sourav19o7/influencer_persona_scrapper" target="_blank" rel="noopener">
+              <div class="shot"><img src="./assets/images/projects/influencer_persona_scrapper.png" alt="Influencer Persona Scraper" loading="lazy"></div>
+              <div class="project-body"><h3>Persona Scraper</h3><span class="badge">repo</span></div>
+              <p>Social scraper for AI persona datasets</p>
+            </a>
+          </li>
+
+          <li data-block="pixel" data-fast data-name="project/cassie" data-cat="ai">
+            <a class="project" href="https://github.com/Sourav19o7/Cassie" target="_blank" rel="noopener">
+              <div class="shot"><img src="./assets/images/projects/Cassie.png" alt="Cassie" loading="lazy"></div>
+              <div class="project-body"><h3>Cassie</h3><span class="badge">repo</span></div>
+              <p>macOS CLI powered by Claude Haiku</p>
+            </a>
+          </li>
+
+          <li data-block="pixel" data-fast data-name="project/zenvest" data-cat="app">
+            <a class="project" href="https://github.com/Sourav19o7/zenvest-android" target="_blank" rel="noopener">
+              <div class="shot"><img src="./assets/images/projects/zenvest-android.png" alt="Zenvest" loading="lazy"></div>
+              <div class="project-body"><h3>Zenvest</h3><span class="badge">repo</span></div>
+              <p>AI finance app for gig workers</p>
+            </a>
+          </li>
+
+          <li data-block="pixel" data-fast data-name="project/mirrorplay" data-cat="app">
+            <a class="project" href="https://github.com/Sourav19o7/MirrorPlay" target="_blank" rel="noopener">
+              <div class="shot"><img src="./assets/images/projects/MirrorPlay.png" alt="MirrorPlay" loading="lazy"></div>
+              <div class="project-body"><h3>MirrorPlay</h3><span class="badge">repo</span></div>
+              <p>AI conflict-resolution platform</p>
+            </a>
+          </li>
+
+          <li data-block="pixel" data-fast data-name="project/hospi-agent" data-cat="app">
+            <a class="project" href="https://github.com/Sourav19o7/Hospi-Agent-Server" target="_blank" rel="noopener">
+              <div class="shot"><img src="./assets/images/projects/Hospi-Agent-Server.png" alt="Hospi-Agent" loading="lazy"></div>
+              <div class="project-body"><h3>Hospi-Agent</h3><span class="badge">repo</span></div>
+              <p>Hospital management backend</p>
+            </a>
+          </li>
+
+          <li data-block="pixel" data-fast data-name="project/read-buddy" data-cat="web">
+            <a class="project" href="https://github.com/Sourav19o7/read-buddy" target="_blank" rel="noopener">
+              <div class="shot"><img src="./assets/images/projects/read-buddy.png" alt="Read Buddy" loading="lazy"></div>
+              <div class="project-body"><h3>Read Buddy</h3><span class="badge">repo</span></div>
+              <p>Full-stack TypeScript reading app</p>
+            </a>
+          </li>
+
+          <li data-block="pixel" data-fast data-name="project/panchang" data-cat="web">
+            <a class="project" href="https://panchang-fe.vercel.app" target="_blank" rel="noopener">
+              <div class="shot"><img src="./assets/images/projects/Panchang-fe.png" alt="Panchang" loading="lazy"></div>
+              <div class="project-body"><h3>Panchang</h3><span class="badge badge--live">live</span></div>
+              <p>Hindu calendar &amp; puja app</p>
+            </a>
+          </li>
+
+          <li data-block="pixel" data-fast data-name="project/type-racer" data-cat="web">
+            <a class="project" href="https://type-racer-ho3m.onrender.com/" target="_blank" rel="noopener">
+              <div class="shot"><img src="./assets/images/projects/Type-Racer-shot.png" alt="Type Racer" loading="lazy"></div>
+              <div class="project-body"><h3>Type Racer</h3><span class="badge badge--live">live</span></div>
+              <p>Multiplayer typing race</p>
+            </a>
+          </li>
+
+          <li data-block="pixel" data-fast data-name="project/code-share" data-cat="web">
+            <a class="project" href="https://code-share-beige.vercel.app" target="_blank" rel="noopener">
+              <div class="shot"><img src="./assets/images/projects/Code-Share.png" alt="Code Share" loading="lazy"></div>
+              <div class="project-body"><h3>Code Share</h3><span class="badge badge--live">live</span></div>
+              <p>Minimalist code sharing</p>
+            </a>
+          </li>
+
+          <li data-block="pixel" data-fast data-name="project/solo-levelling" data-cat="web">
+            <a class="project" href="https://solo-levelling.vercel.app" target="_blank" rel="noopener">
+              <div class="shot"><img src="./assets/images/projects/Solo-levelling.png" alt="Solo Levelling" loading="lazy"></div>
+              <div class="project-body"><h3>Solo Levelling</h3><span class="badge badge--live">live</span></div>
+              <p>Personality quiz app</p>
+            </a>
+          </li>
+
+          <li data-block="pixel" data-fast data-name="project/job-applier" data-cat="web">
+            <a class="project" href="https://github.com/Sourav19o7/Job-Applier" target="_blank" rel="noopener">
+              <div class="shot"><img src="./assets/images/projects/Job-Applier.png" alt="Job Applier" loading="lazy"></div>
+              <div class="project-body"><h3>Job Applier</h3><span class="badge">repo</span></div>
+              <p>Automated job-application tool</p>
+            </a>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+
+    <!-- STACK -->
+    <section class="zone section" id="stack" data-zone="stack" data-name="section#stack">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="sec-idx"><span>06</span> / package.json
+            <span class="status"><i></i><b class="s-building">building</b><b class="s-shipped">shipped</b></span>
+          </p>
+          <h2 class="sec-title" data-type data-name="h2.title">Dependencies</h2>
+        </header>
+
+        <div class="stack-grid">
+          <div class="card stack-card" data-block="forge" data-name="deps/android">
+            <p class="stack-name">android</p>
+            <ul class="chips">
+              <li class="is-hot">Kotlin</li><li class="is-hot">Jetpack Compose</li><li>Android SDK</li><li>Android Jetpack</li>
+              <li>MVVM</li><li>Clean Architecture</li><li>Firebase</li><li>Gradle</li>
+            </ul>
+          </div>
+          <div class="card stack-card" data-block="forge" data-name="deps/web">
+            <p class="stack-name">web &amp; backend</p>
+            <ul class="chips">
+              <li class="is-hot">TypeScript</li><li>React</li><li>React Native</li><li>Node.js</li>
+              <li>Express</li><li>MERN</li><li>JavaScript</li><li>Svelte</li>
+            </ul>
+          </div>
+          <div class="card stack-card" data-block="forge" data-name="deps/cloud-ai">
+            <p class="stack-name">cloud &amp; ai</p>
+            <ul class="chips">
+              <li>AWS</li><li>SageMaker</li><li>Supabase</li><li>Docker</li>
+              <li>MongoDB</li><li>XGBoost</li><li>OCR</li><li>Python</li>
+            </ul>
+          </div>
+          <div class="card stack-card" data-block="forge" data-name="deps/practice">
+            <p class="stack-name">practice</p>
+            <ul class="chips">
+              <li>CI / CD</li><li>GitHub Actions</li><li>Code review</li><li>Agile sprints</li>
+              <li>Project management</li><li>Mentoring</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- RECOGNITION + EDUCATION -->
+    <section class="zone section" id="signal" data-zone="signal" data-name="section#signal">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="sec-idx"><span>07</span> / signal
+            <span class="status"><i></i><b class="s-building">building</b><b class="s-shipped">shipped</b></span>
+          </p>
+          <h2 class="sec-title" data-type data-name="h2.title">Beyond the codebase</h2>
+        </header>
+
+        <div class="signal-grid">
+          <article class="card signal" data-block="pixel" data-name="signal/syrus">
+            <p class="signal-tag">judge · 2026</p>
+            <h3>Agentic AI track, Syrus Hackathon 2026</h3>
+            <p>Judged the Agentic AI track at VESIT across 170+ teams. The winning team shipped an incident-resolution pipeline with an LLM council, a Neo4j knowledge graph and Slack and Jira via MCP.</p>
+          </article>
+          <article class="card signal" data-block="pixel" data-name="signal/best-app">
+            <p class="signal-tag">award · 2023</p>
+            <h3>Google Play Best App of 2023, India</h3>
+            <p>Android developer on Level, the mind-performance app from Level SuperMind that took Google Play's top app award in India.</p>
+          </article>
+          <article class="card signal" data-block="pixel" data-name="signal/writing">
+            <p class="signal-tag">writing</p>
+            <h3>Notes on Android, Compose and AI tooling</h3>
+            <p>Short posts on Compose releases, coding agents and platform changes, shared with 1,600+ followers.</p>
+            <a class="signal-link" href="https://www.linkedin.com/in/souravdey19" target="_blank" rel="noopener">Follow on LinkedIn ↗</a>
+          </article>
+          <article class="card signal" data-block="pixel" data-name="signal/practice">
+            <p class="signal-tag">problem solving</p>
+            <h3>Competitive programming</h3>
+            <p>Keeping the fundamentals sharp on the side.</p>
+            <a class="signal-link" href="https://leetcode.com/Soura_Dey/" target="_blank" rel="noopener">LeetCode ↗</a>
+            <a class="signal-link" href="https://www.codechef.com/users/sourav_dey1907" target="_blank" rel="noopener">CodeChef ↗</a>
+          </article>
+        </div>
+
+        <ol class="edu">
+          <li data-block="architect" data-name="edu/heritage">
+            <div class="card edu-card">
+              <p class="signal-tag">2019 — 2023</p>
+              <h3>Bachelor's degree, Computer Science</h3>
+              <p>Heritage Institute of Technology</p>
+            </div>
+          </li>
+          <li data-block="architect" data-name="edu/dav">
+            <div class="card edu-card">
+              <p class="signal-tag">CBSE · Science</p>
+              <h3>Class 12, 93.2%</h3>
+              <p>DAV Koylanagar, Dhanbad</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="zone section" id="contact" data-zone="contact" data-name="section#contact">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="sec-idx"><span>08</span> / contact.tsx
+            <span class="status"><i></i><b class="s-building">building</b><b class="s-shipped">shipped</b></span>
+          </p>
+          <h2 class="sec-title" data-type data-name="h2.title">Got something to build?</h2>
+        </header>
+
+        <div class="contact-grid">
+          <dl class="contact-list" data-block="forge" data-name="dl.contact">
+            <div><dt>email</dt><dd><a href="mailto:sourav.dey0147@gmail.com">sourav.dey0147@gmail.com</a></dd></div>
+            <div><dt>phone</dt><dd><a href="tel:+917715967797">+91 77159 67797</a></dd></div>
+            <div><dt>linkedin</dt><dd><a href="https://www.linkedin.com/in/souravdey19" target="_blank" rel="noopener">in/souravdey19 ↗</a></dd></div>
+            <div><dt>github</dt><dd><a href="https://github.com/Sourav19o7" target="_blank" rel="noopener">Sourav19o7 ↗</a></dd></div>
+            <div><dt>resume</dt><dd><a href="./assets/resume/Sourav_Resume.pdf" download="Sourav_Resume.pdf">Sourav_Resume.pdf ↓</a></dd></div>
+          </dl>
+
+          <form action="https://formsubmit.co/sourav.dey0147@gmail.com" method="POST" class="card form" data-form data-block="forge" data-name="form.message">
+            <label>
+              <span>name</span>
+              <input type="text" name="fullname" placeholder="Ada Lovelace" required data-form-input>
+            </label>
+            <label>
+              <span>email</span>
+              <input type="email" name="email" placeholder="ada@example.com" required data-form-input>
+            </label>
+            <label>
+              <span>message</span>
+              <textarea name="message" rows="5" placeholder="What are we building?" required data-form-input></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit" disabled data-form-btn>Send message</button>
           </form>
-
-        </section>
-
-      </article>
-
-    </div>
+        </div>
+      </div>
+    </section>
 
   </main>
 
+  <footer class="footer">
+    <div class="wrap footer-row">
+      <p>Built live by Architect, Pixel, Scribe, Forge &amp; Sentinel. Profile data synced from LinkedIn, December 2026.</p>
+      <p>© Sourav Dey</p>
+    </div>
+  </footer>
 
-
-
-
-
-  <!--
-    - custom js link
-  -->
-  <script src="./assets/js/script.js"></script>
-
-  <!--
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
+  <script src="./assets/js/script.js?v=3" defer></script>
 </body>
 
 </html>
