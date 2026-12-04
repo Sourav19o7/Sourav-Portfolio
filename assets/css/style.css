@@ -289,8 +289,8 @@ code, time { font-family: var(--font-mono); }
 
 .slot {
   position: relative;
-  width: min(100%, 360px);
-  aspect-ratio: 800 / 900;
+  width: min(100%, 340px);
+  aspect-ratio: 800 / 1000;
   justify-self: end;
 }
 
@@ -305,7 +305,8 @@ code, time { font-family: var(--font-mono); }
 .p-stage::before {
   content: '';
   position: absolute;
-  inset: 4% 2% 0;
+  inset: 6% 0 auto;
+  aspect-ratio: 1;
   border-radius: 50%;
   border: 1.5px solid rgba(200, 255, 61, 0.55);
   box-shadow: 0 0 40px rgba(200, 255, 61, 0.18), inset 0 0 60px rgba(200, 255, 61, 0.08);

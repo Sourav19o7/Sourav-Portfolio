@@ -563,7 +563,7 @@
     a.hook = null;
     dropAvatar();
     a.ripple();
-    log(a, '+ img.portrait (800 × 900)');
+    log(a, '+ img.portrait (800 × 1000)');
     await a.wait(700);
     a.deselect();
   }
