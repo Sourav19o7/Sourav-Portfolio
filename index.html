@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./assets/css/style.css?v=8">
+  <link rel="stylesheet" href="./assets/css/style.css?v=10">
   <noscript><style>.js-build [data-block] > *{visibility:visible!important;opacity:1!important}</style></noscript>
 </head>
 
@@ -527,8 +527,78 @@
           <p class="sec-idx"><span>05</span> / projects/
             <span class="status"><i></i><b class="s-building">building</b><b class="s-shipped">shipped</b></span>
           </p>
-          <h2 class="sec-title" data-type data-name="h2.title">Side builds &amp; experiments</h2>
+          <h2 class="sec-title" data-type data-name="h2.title">The harder builds, first</h2>
         </header>
+
+        <div class="flagships">
+          <article class="flag flag--lead" style="--accent:#c8ff3d" data-block="forge" data-name="flagship/second-brain">
+            <div class="flag-main">
+              <p class="flag-rank"><b>01</b><span>AI · full-stack · three services</span></p>
+              <h3>Second Brain</h3>
+              <p class="flag-desc">A retrieval-augmented chat product split into three services: a Next.js 15 chat and admin UI, a Node and Express API for auth, brands, conversations and integrations, and a FastAPI backend that embeds the query, searches Pinecone, picks a model through OpenRouter and streams the answer back.</p>
+              <ul class="tags"><li>TypeScript</li><li>Next.js</li><li>Node.js</li><li>Python</li><li>FastAPI</li><li>Pinecone</li><li>OpenRouter</li></ul>
+            </div>
+            <ol class="flow"><li><b>Next.js 15</b><small>chat · admin · auth</small></li><li><b>Express API</b><small>brands · conversations</small></li><li><b>FastAPI RAG</b><small>embed · retrieve · route</small></li><li><b>Pinecone</b><small>vector search</small></li></ol>
+            <div class="flag-foot"><span class="badge">private repo</span></div>
+          </article>
+
+          <article class="flag" style="--accent:#38d5ff" data-block="pixel" data-name="flagship/mesh-segmentor">
+            <div class="flag-main">
+              <p class="flag-rank"><b>02</b><span>AI · cloud · 3D</span></p>
+              <h3>Mesh Segmentor</h3>
+              <p class="flag-desc">Upload a 3D jewelry model and get back a semantically segmented .glb. A FastAPI service on AWS ECS Fargate hands the work to asynchronous background workers and exposes job status by id.</p>
+              <ul class="tags"><li>Python</li><li>FastAPI</li><li>AWS</li><li>ECS Fargate</li></ul>
+            </div>
+            <ol class="flow"><li><b>.3dm upload</b><small>POST /segment</small></li><li><b>FastAPI</b><small>ECS Fargate</small></li><li><b>Async workers</b><small>segmentation</small></li><li><b>.glb</b><small>GET /segment/{id}</small></li></ol>
+            <div class="flag-foot"><a class="flag-link" href="https://github.com/Sourav19o7/mesh-segmentor" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </article>
+
+          <article class="flag" style="--accent:#ff7ac6" data-block="scribe" data-name="flagship/ppe-detector">
+            <div class="flag-main">
+              <p class="flag-rank"><b>03</b><span>computer vision · full-stack</span></p>
+              <h3>PPE Detector</h3>
+              <p class="flag-desc">A workplace safety system. YOLOv8 spots missing helmets, vests, gloves, goggles, masks and shoes, FaceNet with MTCNN handles face-recognition check-in, and every violation is logged with a timestamp and image for a live dashboard and CSV reports.</p>
+              <ul class="tags"><li>Python</li><li>YOLOv8</li><li>FaceNet</li><li>FastAPI</li><li>MongoDB</li><li>Next.js</li></ul>
+            </div>
+            <ol class="flow"><li><b>Camera</b><small>webcam feed</small></li><li><b>YOLOv8 + FaceNet</b><small>PPE · identity</small></li><li><b>FastAPI + MongoDB</b><small>violations · attendance</small></li><li><b>Next.js 16</b><small>dashboard · reports</small></li></ol>
+            <div class="flag-foot"><a class="flag-link" href="https://github.com/Sourav19o7/ppe-detector" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </article>
+
+          <article class="flag" style="--accent:#ffc53d" data-block="architect" data-name="flagship/android-toolkit">
+            <div class="flag-main">
+              <p class="flag-rank"><b>04</b><span>android · developer tooling</span></p>
+              <h3>Android debug toolkit</h3>
+              <p class="flag-desc">Three debug-only Android libraries, all Apache 2.0. ReproKit turns a local timeline into a sanitized bug report, OfflineLab makes offline, slow and flaky networks deterministic through one OkHttp interceptor, and FlagLens shows why a feature flag resolved the way it did.</p>
+              <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>OkHttp</li><li>Unit-tested core</li></ul>
+            </div>
+            <ol class="flow"><li><b>ReproKit</b><small>bug-report bundles</small></li><li><b>OfflineLab</b><small>network chaos</small></li><li><b>FlagLens</b><small>flags · experiments</small></li></ol>
+            <div class="flag-foot"><a class="flag-link" href="https://github.com/Sourav19o7/reprokit-android" target="_blank" rel="noopener">ReproKit ↗</a><a class="flag-link" href="https://github.com/Sourav19o7/offlinelab-android" target="_blank" rel="noopener">OfflineLab ↗</a><a class="flag-link" href="https://github.com/Sourav19o7/flaglens-android" target="_blank" rel="noopener">FlagLens ↗</a></div>
+          </article>
+
+          <article class="flag" style="--accent:#ff6a4d" data-block="forge" data-name="flagship/supportops-ai">
+            <div class="flag-main">
+              <p class="flag-rank"><b>05</b><span>AI · evaluation</span></p>
+              <h3>SupportOps AI</h3>
+              <p class="flag-desc">A support workspace that drafts replies grounded in a knowledge base, with validated source citations. A human approves or rejects each draft, and every run leaves a trace that repeatable evaluations can score.</p>
+              <ul class="tags"><li>Next.js</li><li>FastAPI</li><li>Supabase</li><li>pgvector</li><li>Pytest</li><li>GitHub Actions</li></ul>
+            </div>
+            <ol class="flow"><li><b>Ticket</b><small>create · view</small></li><li><b>Retrieve</b><small>pgvector passages</small></li><li><b>Draft + cite</b><small>LLM · citations</small></li><li><b>Review</b><small>approve · evaluate</small></li></ol>
+            <div class="flag-foot"><a class="flag-link" href="https://github.com/Sourav19o7/supportops-ai" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </article>
+
+          <article class="flag flag--wide" style="--accent:#c8ff3d" data-block="pixel" data-name="flagship/zenvest">
+            <div class="flag-main">
+              <p class="flag-rank"><b>06</b><span>android · multi-module</span></p>
+              <h3>Zenvest</h3>
+              <p class="flag-desc">An AI-powered financial companion for India's gig workers. A multi-module Kotlin app on Compose and Material 3 with Hilt and Clean Architecture, covering OTP sign-in, onboarding, bank-account consent, goals, SIPs, debt and an emergency fund.</p>
+              <ul class="tags"><li>Kotlin 2.1</li><li>Jetpack Compose</li><li>Hilt</li><li>MVVM</li><li>Clean Architecture</li></ul>
+            </div>
+            <ol class="flow"><li><b>core</b><small>network · ui · common</small></li><li><b>feature-auth</b><small>login · OTP</small></li><li><b>feature-consent</b><small>bank linking</small></li><li><b>feature-dashboard</b><small>goals · SIPs · debt</small></li></ol>
+            <div class="flag-foot"><a class="flag-link" href="https://github.com/Sourav19o7/zenvest-android" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </article>
+        </div>
+
+        <h3 class="sub-title">More builds &amp; experiments</h3>
 
         <div class="filters" role="group" aria-label="Filter projects">
           <button type="button" class="chip is-active" data-filter="all">All</button>
@@ -538,7 +608,6 @@
         </div>
 
         <ul class="projects">
-
           <li data-block="pixel" data-fast data-name="project/maestrade" data-cat="ai">
             <a class="project" href="https://github.com/Sourav19o7/maestrade" target="_blank" rel="noopener">
               <div class="shot"><img src="./assets/images/projects/maestrade-shot.png" alt="Maestrade" loading="lazy"></div>
@@ -546,15 +615,6 @@
               <p>Control surface for AI trading agents</p>
             </a>
           </li>
-
-          <li data-block="pixel" data-fast data-name="project/mesh-segmentor" data-cat="ai">
-            <a class="project" href="https://github.com/Sourav19o7/mesh-segmentor" target="_blank" rel="noopener">
-              <div class="shot"><img src="./assets/images/projects/mesh-segmentor.png" alt="Mesh Segmentor" loading="lazy"></div>
-              <div class="project-body"><h3>Mesh Segmentor</h3><span class="badge">repo</span></div>
-              <p>3D jewelry segmentation SaaS on AWS</p>
-            </a>
-          </li>
-
           <li data-block="pixel" data-fast data-name="project/poker-advisor" data-cat="ai">
             <a class="project" href="https://github.com/Sourav19o7/poker-advisor" target="_blank" rel="noopener">
               <div class="shot"><img src="./assets/images/projects/poker-advisor-shot.png" alt="Poker Advisor" loading="lazy"></div>
@@ -562,7 +622,6 @@
               <p>Monte Carlo Texas Hold'em advisor</p>
             </a>
           </li>
-
           <li data-block="pixel" data-fast data-name="project/impactscore" data-cat="ai">
             <a class="project" href="https://github.com/Sourav19o7/impactscore" target="_blank" rel="noopener">
               <div class="shot"><img src="./assets/images/projects/impactscore-shot.png" alt="ImpactScore" loading="lazy"></div>
@@ -570,7 +629,6 @@
               <p>AI speech analysis with Claude</p>
             </a>
           </li>
-
           <li data-block="pixel" data-fast data-name="project/polymarket-kalshi-arb" data-cat="ai">
             <a class="project" href="https://github.com/Sourav19o7/polymarket-kalshi-arb" target="_blank" rel="noopener">
               <div class="shot"><img src="./assets/images/projects/polymarket-kalshi-arb-shot.svg" alt="Polymarket–Kalshi Arb" loading="lazy"></div>
@@ -578,15 +636,6 @@
               <p>Cross-platform arbitrage detector</p>
             </a>
           </li>
-
-          <li data-block="pixel" data-fast data-name="project/ppe-detector" data-cat="ai">
-            <a class="project" href="https://github.com/Sourav19o7/ppe-detector" target="_blank" rel="noopener">
-              <div class="shot"><img src="./assets/images/projects/ppe-detector.png" alt="PPE Detector" loading="lazy"></div>
-              <div class="project-body"><h3>PPE Detector</h3><span class="badge">repo</span></div>
-              <p>YOLOv8 safety + face recognition</p>
-            </a>
-          </li>
-
           <li data-block="pixel" data-fast data-name="project/butters-bf" data-cat="ai">
             <a class="project" href="https://github.com/Sourav19o7/butters-bf" target="_blank" rel="noopener">
               <div class="shot"><img src="./assets/images/projects/butters-bf.png" alt="Butters BF" loading="lazy"></div>
@@ -594,47 +643,6 @@
               <p>Real-time dog behavior vision AI</p>
             </a>
           </li>
-
-          <li data-block="pixel" data-fast data-name="project/persona-scraper" data-cat="ai">
-            <a class="project" href="https://github.com/Sourav19o7/influencer_persona_scrapper" target="_blank" rel="noopener">
-              <div class="shot"><img src="./assets/images/projects/influencer_persona_scrapper.png" alt="Influencer Persona Scraper" loading="lazy"></div>
-              <div class="project-body"><h3>Persona Scraper</h3><span class="badge">repo</span></div>
-              <p>Social scraper for AI persona datasets</p>
-            </a>
-          </li>
-
-          <li data-block="pixel" data-fast data-name="project/cassie" data-cat="ai">
-            <a class="project" href="https://github.com/Sourav19o7/Cassie" target="_blank" rel="noopener">
-              <div class="shot"><img src="./assets/images/projects/Cassie.png" alt="Cassie" loading="lazy"></div>
-              <div class="project-body"><h3>Cassie</h3><span class="badge">repo</span></div>
-              <p>macOS CLI powered by Claude Haiku</p>
-            </a>
-          </li>
-
-          <li data-block="pixel" data-fast data-name="project/zenvest" data-cat="app">
-            <a class="project" href="https://github.com/Sourav19o7/zenvest-android" target="_blank" rel="noopener">
-              <div class="shot"><img src="./assets/images/projects/zenvest-android.png" alt="Zenvest" loading="lazy"></div>
-              <div class="project-body"><h3>Zenvest</h3><span class="badge">repo</span></div>
-              <p>AI finance app for gig workers</p>
-            </a>
-          </li>
-
-          <li data-block="pixel" data-fast data-name="project/mirrorplay" data-cat="app">
-            <a class="project" href="https://github.com/Sourav19o7/MirrorPlay" target="_blank" rel="noopener">
-              <div class="shot"><img src="./assets/images/projects/MirrorPlay.png" alt="MirrorPlay" loading="lazy"></div>
-              <div class="project-body"><h3>MirrorPlay</h3><span class="badge">repo</span></div>
-              <p>AI conflict-resolution platform</p>
-            </a>
-          </li>
-
-          <li data-block="pixel" data-fast data-name="project/hospi-agent" data-cat="app">
-            <a class="project" href="https://github.com/Sourav19o7/Hospi-Agent-Server" target="_blank" rel="noopener">
-              <div class="shot"><img src="./assets/images/projects/Hospi-Agent-Server.png" alt="Hospi-Agent" loading="lazy"></div>
-              <div class="project-body"><h3>Hospi-Agent</h3><span class="badge">repo</span></div>
-              <p>Hospital management backend</p>
-            </a>
-          </li>
-
           <li data-block="pixel" data-fast data-name="project/read-buddy" data-cat="web">
             <a class="project" href="https://github.com/Sourav19o7/read-buddy" target="_blank" rel="noopener">
               <div class="shot"><img src="./assets/images/projects/read-buddy.png" alt="Read Buddy" loading="lazy"></div>
@@ -642,7 +650,34 @@
               <p>Full-stack TypeScript reading app</p>
             </a>
           </li>
-
+          <li data-block="pixel" data-fast data-name="project/cassie" data-cat="ai">
+            <a class="project" href="https://github.com/Sourav19o7/Cassie" target="_blank" rel="noopener">
+              <div class="shot"><img src="./assets/images/projects/Cassie.png" alt="Cassie" loading="lazy"></div>
+              <div class="project-body"><h3>Cassie</h3><span class="badge">repo</span></div>
+              <p>macOS CLI powered by Claude Haiku</p>
+            </a>
+          </li>
+          <li data-block="pixel" data-fast data-name="project/mirrorplay" data-cat="app">
+            <a class="project" href="https://github.com/Sourav19o7/MirrorPlay" target="_blank" rel="noopener">
+              <div class="shot"><img src="./assets/images/projects/MirrorPlay.png" alt="MirrorPlay" loading="lazy"></div>
+              <div class="project-body"><h3>MirrorPlay</h3><span class="badge">repo</span></div>
+              <p>AI conflict-resolution platform</p>
+            </a>
+          </li>
+          <li data-block="pixel" data-fast data-name="project/persona-scraper" data-cat="ai">
+            <a class="project" href="https://github.com/Sourav19o7/influencer_persona_scrapper" target="_blank" rel="noopener">
+              <div class="shot"><img src="./assets/images/projects/influencer_persona_scrapper.png" alt="Influencer Persona Scraper" loading="lazy"></div>
+              <div class="project-body"><h3>Persona Scraper</h3><span class="badge">repo</span></div>
+              <p>Social scraper for AI persona datasets</p>
+            </a>
+          </li>
+          <li data-block="pixel" data-fast data-name="project/hospi-agent" data-cat="app">
+            <a class="project" href="https://github.com/Sourav19o7/Hospi-Agent-Server" target="_blank" rel="noopener">
+              <div class="shot"><img src="./assets/images/projects/Hospi-Agent-Server.png" alt="Hospi-Agent" loading="lazy"></div>
+              <div class="project-body"><h3>Hospi-Agent</h3><span class="badge">repo</span></div>
+              <p>Hospital management backend</p>
+            </a>
+          </li>
           <li data-block="pixel" data-fast data-name="project/panchang" data-cat="web">
             <a class="project" href="https://panchang-fe.vercel.app" target="_blank" rel="noopener">
               <div class="shot"><img src="./assets/images/projects/Panchang-fe.png" alt="Panchang" loading="lazy"></div>
@@ -650,7 +685,6 @@
               <p>Hindu calendar &amp; puja app</p>
             </a>
           </li>
-
           <li data-block="pixel" data-fast data-name="project/type-racer" data-cat="web">
             <a class="project" href="https://type-racer-ho3m.onrender.com/" target="_blank" rel="noopener">
               <div class="shot"><img src="./assets/images/projects/Type-Racer-shot.png" alt="Type Racer" loading="lazy"></div>
@@ -658,7 +692,6 @@
               <p>Multiplayer typing race</p>
             </a>
           </li>
-
           <li data-block="pixel" data-fast data-name="project/code-share" data-cat="web">
             <a class="project" href="https://code-share-beige.vercel.app" target="_blank" rel="noopener">
               <div class="shot"><img src="./assets/images/projects/Code-Share.png" alt="Code Share" loading="lazy"></div>
@@ -666,20 +699,18 @@
               <p>Minimalist code sharing</p>
             </a>
           </li>
-
-          <li data-block="pixel" data-fast data-name="project/solo-levelling" data-cat="web">
-            <a class="project" href="https://solo-levelling.vercel.app" target="_blank" rel="noopener">
-              <div class="shot"><img src="./assets/images/projects/Solo-levelling.png" alt="Solo Levelling" loading="lazy"></div>
-              <div class="project-body"><h3>Solo Levelling</h3><span class="badge badge--live">live</span></div>
-              <p>Personality quiz app</p>
-            </a>
-          </li>
-
           <li data-block="pixel" data-fast data-name="project/job-applier" data-cat="web">
             <a class="project" href="https://github.com/Sourav19o7/Job-Applier" target="_blank" rel="noopener">
               <div class="shot"><img src="./assets/images/projects/Job-Applier.png" alt="Job Applier" loading="lazy"></div>
               <div class="project-body"><h3>Job Applier</h3><span class="badge">repo</span></div>
               <p>Automated job-application tool</p>
+            </a>
+          </li>
+          <li data-block="pixel" data-fast data-name="project/solo-levelling" data-cat="web">
+            <a class="project" href="https://solo-levelling.vercel.app" target="_blank" rel="noopener">
+              <div class="shot"><img src="./assets/images/projects/Solo-levelling.png" alt="Solo Levelling" loading="lazy"></div>
+              <div class="project-body"><h3>Solo Levelling</h3><span class="badge badge--live">live</span></div>
+              <p>Personality quiz app</p>
             </a>
           </li>
 
@@ -835,7 +866,7 @@
     </div>
   </footer>
 
-  <script src="./assets/js/script.js?v=5" defer></script>
+  <script src="./assets/js/script.js?v=6" defer></script>
 </body>
 
 </html>

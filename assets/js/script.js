@@ -154,7 +154,7 @@
     paint(0);
   });
 
-  $$('.card, .stat, .project, .stage, .gcard').forEach(card => {
+  $$('.card, .stat, .project, .stage, .gcard, .flag').forEach(card => {
     card.addEventListener('pointermove', e => {
       const r = card.getBoundingClientRect();
       card.style.setProperty('--mx', (e.clientX - r.left).toFixed(0) + 'px');
