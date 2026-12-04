@@ -343,9 +343,9 @@ code, time { font-family: var(--font-mono); }
   position: absolute;
   inset: 0;
   background: var(--c);
-  -webkit-mask: url(../images/sourav-portrait.webp) center / contain no-repeat, linear-gradient(#000 58%, transparent 80%);
+  -webkit-mask: url(../images/sourav-portrait.webp?v=2) center / contain no-repeat, linear-gradient(#000 58%, transparent 80%);
   -webkit-mask-composite: source-in;
-  mask: url(../images/sourav-portrait.webp) center / contain no-repeat, linear-gradient(#000 58%, transparent 80%);
+  mask: url(../images/sourav-portrait.webp?v=2) center / contain no-repeat, linear-gradient(#000 58%, transparent 80%);
   mask-composite: intersect;
   will-change: translate;
 }
@@ -547,7 +547,7 @@ mark.is-picked { background: rgba(255, 197, 61, 0.2); color: #fff; box-shadow: i
 .form .btn { justify-self: start; }
 
 .footer { margin-top: clamp(72px, 11vw, 140px); padding-block: 32px 96px; border-top: 1px solid var(--line); }
-.footer-row { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; font: 400 12px var(--font-mono); color: var(--dim); }
+.footer-row { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; font: 400 12px var(--font-mono); color: var(--muted); }
 
 /* ═════════════ the build: wireframe → built ═════════════ */
 
@@ -990,3 +990,5 @@ mark.is-picked { background: rgba(255, 197, 61, 0.2); color: #fff; box-shadow: i
 .phone--poster img { border: 0; border-radius: 22px; }
 .stage-links { margin-top: 18px; }
 .gcard[style] { cursor: default; }
+
+.gcard:active, .flag:active, .project:active { transform: translateY(1px) scale(0.985); transition-duration: 0.08s; }
