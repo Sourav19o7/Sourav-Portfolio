@@ -11,8 +11,37 @@
   <meta property="og:title" content="Sourav Dey — Lead Android Developer">
   <meta property="og:description" content="Native Android in Kotlin and Jetpack Compose. Lead Android Developer at Cal AI, previously Level SuperMind (Google Play Best App of 2023, India).">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sourav.platypuslabs.in/">
+  <meta property="og:image" content="https://sourav.platypuslabs.in/assets/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sourav Dey — Lead Android Developer">
+  <meta name="twitter:image" content="https://sourav.platypuslabs.in/assets/images/og.jpg">
+  <link rel="canonical" href="https://sourav.platypuslabs.in/">
 
-  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+  <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="./assets/images/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="./assets/images/apple-touch-icon.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sourav Dey",
+    "url": "https://sourav.platypuslabs.in/",
+    "image": "https://sourav.platypuslabs.in/assets/images/og.jpg",
+    "jobTitle": "Lead Android Developer",
+    "worksFor": { "@type": "Organization", "name": "Cal AI" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Heritage Institute of Technology" },
+      { "@type": "Organization", "name": "Level SuperMind" }
+    ],
+    "knowsAbout": ["Android", "Kotlin", "Jetpack Compose", "Clean Architecture", "TypeScript", "AI engineering"],
+    "address": { "@type": "PostalAddress", "addressLocality": "Bengaluru", "addressCountry": "IN" },
+    "sameAs": ["https://www.linkedin.com/in/souravdey19", "https://github.com/Sourav19o7"]
+  }
+  </script>
 
   <script>
     (function () {
@@ -26,7 +55,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./assets/css/style.css?v=11">
+  <link rel="stylesheet" href="./assets/css/style.css?v=14">
   <noscript><style>.js-build [data-block] > *{visibility:visible!important;opacity:1!important}</style></noscript>
 </head>
 
@@ -59,10 +88,13 @@
         <li style="--c:var(--sentinel)">R</li>
       </ul>
       <span class="session-text" data-session-text>5 agents live</span>
+      <button class="pill-btn pill-btn--theme" type="button" data-theme-btn aria-pressed="false" aria-label="Play the intro theme"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span data-theme-label>theme</span></button>
       <button class="pill-btn" type="button" data-session-btn hidden>skip build</button>
       <a class="pill-btn pill-btn--solid" href="./assets/resume/Sourav_Resume.pdf" download="Sourav_Resume.pdf">resume ↓</a>
     </div>
   </header>
+
+  <p class="theme-hint" data-theme-hint role="status">♪ tap for the main-character theme</p>
 
   <div class="agents-layer" aria-hidden="true" data-agents-layer></div>
 
@@ -260,6 +292,21 @@
             </article>
           </li>
 
+          <li data-block="forge" data-name="work/kavach-astro">
+            <span class="node"></span>
+            <article class="card commit">
+              <div class="commit-head"><code class="hash">a3f9c21</code><time>Jul 2026 — Present</time></div>
+              <h3 class="commit-role">Product &amp; Tech Lead <span>@ Kavach Astro</span></h3>
+              <p class="commit-where">Android · iOS · web · backend</p>
+              <ul class="diff">
+                <li>Own the product direction and the engineering: a Vedic astrology app live on Google Play, with iOS and web clients on one shared backend.</li>
+                <li>Wrote 914 commits across the Kotlin and Compose Android app, the SwiftUI iOS app, the web app and the Node and TypeScript backend.</li>
+                <li>Shipped 16 app languages, including right-to-left Arabic, Superwall paywalls on both apps, and server-first product analytics.</li>
+              </ul>
+              <ul class="tags"><li>Kotlin</li><li>SwiftUI</li><li>Node.js</li><li>TypeScript</li><li><a href="https://play.google.com/store/apps/details?id=com.kavacham.app" target="_blank" rel="noopener">Google Play ↗</a></li></ul>
+            </article>
+          </li>
+
           <li data-block="forge" data-name="work/level-supermind">
             <span class="node"></span>
             <article class="card commit">
@@ -288,7 +335,7 @@
             <article class="card commit">
               <div class="commit-head"><code class="hash">7be02d5</code><time>Freelance</time></div>
               <h3 class="commit-role">AI &amp; Full-Stack Engineer <span>@ Rezinix</span></h3>
-              <p>Building AI-powered shop-floor intelligence for jewelry quality control: XRF rejection prediction on AWS SageMaker, OCR pipelines, ERP integrations, and BIS compliance.</p>
+              <p>Building AI-powered shop-floor intelligence for jewelry quality control: Built GemVision, an AI jewelry design platform, plus a hallmarking turnaround predictor on AWS SageMaker, XRF rejection alerts, OCR pipelines, ERP integrations, and BIS compliance.</p>
               <ul class="tags"><li>AWS SageMaker</li><li>XGBoost</li><li>OCR</li><li>Python</li></ul>
             </article>
           </li>
@@ -341,6 +388,51 @@
           </p>
           <h2 class="sec-title" data-type data-name="h2.title">Real screens from real products</h2>
         </header>
+
+                <article class="stage" style="--accent:#ffb547" data-block="pixel" data-name="carousel/kavach-astro">
+          <div class="stage-info">
+            <p class="stage-kicker">android · ios · web · live on google play</p>
+            <h3>Kavach Astro</h3>
+            <p>A Vedic astrology app with your Kundali, a Dasha timeline, a daily reading built from your own chart, Guna Milan compatibility and an AI astrologer. I run product and tech: the Kotlin and Compose Android app, the SwiftUI iOS app, the installable web app and the Node and TypeScript backend they share.</p>
+            <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>SwiftUI</li><li>Node.js</li><li>TypeScript</li><li>Superwall</li></ul>
+            <dl class="stage-facts"><div><dt>914</dt><dd>commits in the repo</dd></div><div><dt>16</dt><dd>app languages, incl. right-to-left Arabic</dd></div></dl>
+            <p class="stage-links"><a class="flag-link" href="https://play.google.com/store/apps/details?id=com.kavacham.app" target="_blank" rel="noopener">Google Play ↗</a></p>
+          </div>
+          <div class="carousel carousel--phones" data-carousel data-autoplay="3400">
+            <div class="car-track" tabindex="0" aria-label="Kavach Astro store screens">
+              <ul class="car-list">
+              <li class="car-slide">
+                <figure class="phone phone--poster"><img src="./assets/images/showcase/kavach-1.jpg" alt="Kavach Astro: Birth chart" width="618" height="1100" loading="lazy" decoding="async"><figcaption><b>01</b> Birth chart</figcaption></figure>
+              </li>
+              <li class="car-slide">
+                <figure class="phone phone--poster"><img src="./assets/images/showcase/kavach-2.jpg" alt="Kavach Astro: Today" width="618" height="1100" loading="lazy" decoding="async"><figcaption><b>02</b> Today</figcaption></figure>
+              </li>
+              <li class="car-slide">
+                <figure class="phone phone--poster"><img src="./assets/images/showcase/kavach-3.jpg" alt="Kavach Astro: Ask a pandit" width="618" height="1100" loading="lazy" decoding="async"><figcaption><b>03</b> Ask a pandit</figcaption></figure>
+              </li>
+              <li class="car-slide">
+                <figure class="phone phone--poster"><img src="./assets/images/showcase/kavach-4.jpg" alt="Kavach Astro: Rising sign" width="618" height="1100" loading="lazy" decoding="async"><figcaption><b>04</b> Rising sign</figcaption></figure>
+              </li>
+              <li class="car-slide">
+                <figure class="phone phone--poster"><img src="./assets/images/showcase/kavach-5.jpg" alt="Kavach Astro: Daily tarot" width="618" height="1100" loading="lazy" decoding="async"><figcaption><b>05</b> Daily tarot</figcaption></figure>
+              </li>
+              <li class="car-slide">
+                <figure class="phone phone--poster"><img src="./assets/images/showcase/kavach-6.jpg" alt="Kavach Astro: Dasha timeline" width="618" height="1100" loading="lazy" decoding="async"><figcaption><b>06</b> Dasha timeline</figcaption></figure>
+              </li>
+              <li class="car-slide">
+                <figure class="phone phone--poster"><img src="./assets/images/showcase/kavach-7.jpg" alt="Kavach Astro: Readers" width="618" height="1100" loading="lazy" decoding="async"><figcaption><b>07</b> Readers</figcaption></figure>
+              </li>
+              </ul>
+            </div>
+          <div class="car-ui">
+            <button class="car-btn" type="button" data-prev aria-label="Previous"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4.5 7 10l5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <button class="car-btn" type="button" data-next aria-label="Next"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7.5 4.5 5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <div class="car-dots" role="tablist"></div>
+            <span class="car-count"></span>
+          </div>
+          <i class="car-bar" aria-hidden="true"></i>
+          </div>
+        </article>
 
         <article class="stage" style="--accent:#ff7ac6" data-block="pixel" data-name="carousel/spandan">
           <div class="stage-info">
@@ -468,43 +560,43 @@
           </div>
         </article>
 
-        <article class="stage stage--wide" style="--accent:#c8ff3d" data-block="pixel" data-name="carousel/more-shipped">
+        <article class="stage stage--wide" style="--accent:#c8ff3d" data-block="pixel" data-name="carousel/systems">
           <div class="stage-info">
-            <p class="stage-kicker">ios · web · open source</p>
-            <h3>More things I shipped</h3>
+            <p class="stage-kicker">production systems · built with teams</p>
+            <h3>The systems behind the apps</h3>
           </div>
-          <div class="carousel carousel--cards" data-carousel data-autoplay="3000">
-            <div class="car-track" tabindex="0" aria-label="More shipped projects">
+          <div class="carousel carousel--cards" data-carousel data-autoplay="3600">
+            <div class="car-track" tabindex="0" aria-label="Production systems">
               <ul class="car-list">
               <li class="car-slide">
-                <a class="gcard is-portrait" href="https://github.com/Sourav19o7/poker-advisor" target="_blank" rel="noopener">
-                  <div class="gcard-img"><img src="./assets/images/showcase/poker-1.jpg" alt="Poker Advisor: iOS · SwiftUI" loading="lazy" decoding="async"></div>
-                  <div class="gcard-body"><span>iOS · SwiftUI</span><h4>Poker Advisor <i>↗</i></h4><p>Monte Carlo equity engine behind a native dark UI.</p></div>
-                </a>
+                <div class="gcard" style="--accent:#ff7ac6">
+                  <div class="gcard-img"><img src="./assets/images/showcase/sys-gemvision.webp" alt="GemVision" loading="lazy" decoding="async"></div>
+                  <div class="gcard-body"><span>ai saas · rezinix · private</span><h4>GemVision</h4><p>Text-to-jewelry design, 2D to 3D, blueprints and live-priced cost estimates.</p></div>
+                </div>
               </li>
               <li class="car-slide">
-                <a class="gcard is-portrait" href="https://github.com/Sourav19o7/poker-advisor" target="_blank" rel="noopener">
-                  <div class="gcard-img"><img src="./assets/images/showcase/poker-2.jpg" alt="Poker Advisor: iOS · verdict" loading="lazy" decoding="async"></div>
-                  <div class="gcard-body"><span>iOS · verdict</span><h4>Poker Advisor <i>↗</i></h4><p>Fold, call or raise, with the sizing and the math.</p></div>
-                </a>
+                <div class="gcard" style="--accent:#38d5ff">
+                  <div class="gcard-img"><img src="./assets/images/showcase/sys-tat.webp" alt="TAT Predictor" loading="lazy" decoding="async"></div>
+                  <div class="gcard-body"><span>ml · aws sagemaker · private</span><h4>TAT Predictor</h4><p>XGBoost on SageMaker predicts hallmarking turnaround, served by FastAPI.</p></div>
+                </div>
               </li>
               <li class="car-slide">
-                <a class="gcard" href="https://github.com/Sourav19o7/impactscore" target="_blank" rel="noopener">
-                  <div class="gcard-img"><img src="./assets/images/showcase/impactscore-dashboard.jpg" alt="ImpactScore: Web · Claude" loading="lazy" decoding="async"></div>
-                  <div class="gcard-body"><span>Web · Claude</span><h4>ImpactScore <i>↗</i></h4><p>Record a talk, get an animated score and feedback.</p></div>
-                </a>
+                <div class="gcard" style="--accent:#ffc53d">
+                  <div class="gcard-img"><img src="./assets/images/showcase/sys-hallmark.webp" alt="Hallmark QC" loading="lazy" decoding="async"></div>
+                  <div class="gcard-body"><span>ocr · quality control · private</span><h4>Hallmark QC</h4><p>Reads the HUID and purity from hallmark photos and checks them against the tag sheet.</p></div>
+                </div>
               </li>
               <li class="car-slide">
-                <a class="gcard" href="https://github.com/Sourav19o7/maestrade" target="_blank" rel="noopener">
-                  <div class="gcard-img"><img src="./assets/images/showcase/maestrade-overview.jpg" alt="Maestrade: Web · TypeScript" loading="lazy" decoding="async"></div>
-                  <div class="gcard-body"><span>Web · TypeScript</span><h4>Maestrade <i>↗</i></h4><p>Six trading-agent repos explained as animated flows.</p></div>
-                </a>
+                <div class="gcard" style="--accent:#ff6a4d">
+                  <div class="gcard-img"><img src="./assets/images/showcase/sys-frameforge.webp" alt="FrameForge Clips" loading="lazy" decoding="async"></div>
+                  <div class="gcard-body"><span>video ai · backend · private</span><h4>FrameForge Clips</h4><p>Long video to vertical clips, with a rights policy and a human review step.</p></div>
+                </div>
               </li>
               <li class="car-slide">
-                <a class="gcard" href="https://type-racer-ho3m.onrender.com/" target="_blank" rel="noopener">
-                  <div class="gcard-img"><img src="./assets/images/showcase/typeracer.jpg" alt="Type-Racer: Web · live" loading="lazy" decoding="async"></div>
-                  <div class="gcard-body"><span>Web · live</span><h4>Type-Racer <i>↗</i></h4><p>Real-time multiplayer typing races with WPM scoring.</p></div>
-                </a>
+                <div class="gcard" style="--accent:#c8ff3d">
+                  <div class="gcard-img"><img src="./assets/images/showcase/sys-platypusops.webp" alt="Platypus Ops" loading="lazy" decoding="async"></div>
+                  <div class="gcard-body"><span>next.js · supabase · private</span><h4>Platypus Ops</h4><p>Weekly KPIs, forecasts and the team meeting for a property business.</p></div>
+                </div>
               </li>
               </ul>
             </div>
@@ -610,23 +702,9 @@
         <ul class="projects">
           <li data-block="pixel" data-fast data-name="project/maestrade" data-cat="ai">
             <a class="project" href="https://github.com/Sourav19o7/maestrade" target="_blank" rel="noopener">
-              <div class="shot"><img src="./assets/images/projects/maestrade-shot.png" alt="Maestrade" loading="lazy"></div>
+              <div class="shot"><img src="./assets/images/projects/maestrade-shot.webp" alt="Maestrade" loading="lazy"></div>
               <div class="project-body"><h3>Maestrade</h3><span class="badge">repo</span></div>
               <p>Control surface for AI trading agents</p>
-            </a>
-          </li>
-          <li data-block="pixel" data-fast data-name="project/poker-advisor" data-cat="ai">
-            <a class="project" href="https://github.com/Sourav19o7/poker-advisor" target="_blank" rel="noopener">
-              <div class="shot"><img src="./assets/images/projects/poker-advisor-shot.png" alt="Poker Advisor" loading="lazy"></div>
-              <div class="project-body"><h3>Poker Advisor</h3><span class="badge">repo</span></div>
-              <p>Monte Carlo Texas Hold'em advisor</p>
-            </a>
-          </li>
-          <li data-block="pixel" data-fast data-name="project/impactscore" data-cat="ai">
-            <a class="project" href="https://github.com/Sourav19o7/impactscore" target="_blank" rel="noopener">
-              <div class="shot"><img src="./assets/images/projects/impactscore-shot.png" alt="ImpactScore" loading="lazy"></div>
-              <div class="project-body"><h3>ImpactScore</h3><span class="badge">repo</span></div>
-              <p>AI speech analysis with Claude</p>
             </a>
           </li>
           <li data-block="pixel" data-fast data-name="project/polymarket-kalshi-arb" data-cat="ai">
@@ -636,81 +714,60 @@
               <p>Cross-platform arbitrage detector</p>
             </a>
           </li>
-          <li data-block="pixel" data-fast data-name="project/butters-bf" data-cat="ai">
-            <a class="project" href="https://github.com/Sourav19o7/butters-bf" target="_blank" rel="noopener">
-              <div class="shot"><img src="./assets/images/projects/butters-bf.png" alt="Butters BF" loading="lazy"></div>
-              <div class="project-body"><h3>Butters BF</h3><span class="badge">repo</span></div>
-              <p>Real-time dog behavior vision AI</p>
+          <li data-block="pixel" data-fast data-name="project/impactscore" data-cat="ai">
+            <a class="project" href="https://github.com/Sourav19o7/impactscore" target="_blank" rel="noopener">
+              <div class="shot"><img src="./assets/images/projects/impactscore-shot.webp" alt="ImpactScore" loading="lazy"></div>
+              <div class="project-body"><h3>ImpactScore</h3><span class="badge">repo</span></div>
+              <p>AI speech analysis with Claude</p>
             </a>
           </li>
           <li data-block="pixel" data-fast data-name="project/read-buddy" data-cat="web">
             <a class="project" href="https://github.com/Sourav19o7/read-buddy" target="_blank" rel="noopener">
-              <div class="shot"><img src="./assets/images/projects/read-buddy.png" alt="Read Buddy" loading="lazy"></div>
+              <div class="shot"><img src="./assets/images/projects/read-buddy.webp" alt="Read Buddy" loading="lazy"></div>
               <div class="project-body"><h3>Read Buddy</h3><span class="badge">repo</span></div>
               <p>Full-stack TypeScript reading app</p>
             </a>
           </li>
-          <li data-block="pixel" data-fast data-name="project/cassie" data-cat="ai">
-            <a class="project" href="https://github.com/Sourav19o7/Cassie" target="_blank" rel="noopener">
-              <div class="shot"><img src="./assets/images/projects/Cassie.png" alt="Cassie" loading="lazy"></div>
-              <div class="project-body"><h3>Cassie</h3><span class="badge">repo</span></div>
-              <p>macOS CLI powered by Claude Haiku</p>
-            </a>
-          </li>
-          <li data-block="pixel" data-fast data-name="project/mirrorplay" data-cat="app">
-            <a class="project" href="https://github.com/Sourav19o7/MirrorPlay" target="_blank" rel="noopener">
-              <div class="shot"><img src="./assets/images/projects/MirrorPlay.png" alt="MirrorPlay" loading="lazy"></div>
-              <div class="project-body"><h3>MirrorPlay</h3><span class="badge">repo</span></div>
-              <p>AI conflict-resolution platform</p>
-            </a>
-          </li>
           <li data-block="pixel" data-fast data-name="project/persona-scraper" data-cat="ai">
             <a class="project" href="https://github.com/Sourav19o7/influencer_persona_scrapper" target="_blank" rel="noopener">
-              <div class="shot"><img src="./assets/images/projects/influencer_persona_scrapper.png" alt="Influencer Persona Scraper" loading="lazy"></div>
+              <div class="shot"><img src="./assets/images/projects/influencer_persona_scrapper.webp" alt="Influencer Persona Scraper" loading="lazy"></div>
               <div class="project-body"><h3>Persona Scraper</h3><span class="badge">repo</span></div>
               <p>Social scraper for AI persona datasets</p>
             </a>
           </li>
           <li data-block="pixel" data-fast data-name="project/hospi-agent" data-cat="app">
             <a class="project" href="https://github.com/Sourav19o7/Hospi-Agent-Server" target="_blank" rel="noopener">
-              <div class="shot"><img src="./assets/images/projects/Hospi-Agent-Server.png" alt="Hospi-Agent" loading="lazy"></div>
+              <div class="shot"><img src="./assets/images/projects/Hospi-Agent-Server.webp" alt="Hospi-Agent" loading="lazy"></div>
               <div class="project-body"><h3>Hospi-Agent</h3><span class="badge">repo</span></div>
               <p>Hospital management backend</p>
             </a>
           </li>
+          <li data-block="pixel" data-fast data-name="project/mirrorplay" data-cat="app">
+            <a class="project" href="https://github.com/Sourav19o7/MirrorPlay" target="_blank" rel="noopener">
+              <div class="shot"><img src="./assets/images/projects/MirrorPlay.webp" alt="MirrorPlay" loading="lazy"></div>
+              <div class="project-body"><h3>MirrorPlay</h3><span class="badge">repo</span></div>
+              <p>AI conflict-resolution platform</p>
+            </a>
+          </li>
           <li data-block="pixel" data-fast data-name="project/panchang" data-cat="web">
             <a class="project" href="https://panchang-fe.vercel.app" target="_blank" rel="noopener">
-              <div class="shot"><img src="./assets/images/projects/Panchang-fe.png" alt="Panchang" loading="lazy"></div>
+              <div class="shot"><img src="./assets/images/projects/Panchang-fe.webp" alt="Panchang" loading="lazy"></div>
               <div class="project-body"><h3>Panchang</h3><span class="badge badge--live">live</span></div>
               <p>Hindu calendar &amp; puja app</p>
             </a>
           </li>
-          <li data-block="pixel" data-fast data-name="project/type-racer" data-cat="web">
-            <a class="project" href="https://type-racer-ho3m.onrender.com/" target="_blank" rel="noopener">
-              <div class="shot"><img src="./assets/images/projects/Type-Racer-shot.png" alt="Type Racer" loading="lazy"></div>
-              <div class="project-body"><h3>Type Racer</h3><span class="badge badge--live">live</span></div>
-              <p>Multiplayer typing race</p>
+          <li data-block="pixel" data-fast data-name="project/cassie" data-cat="ai">
+            <a class="project" href="https://github.com/Sourav19o7/Cassie" target="_blank" rel="noopener">
+              <div class="shot"><img src="./assets/images/projects/Cassie.webp" alt="Cassie" loading="lazy"></div>
+              <div class="project-body"><h3>Cassie</h3><span class="badge">repo</span></div>
+              <p>macOS CLI powered by Claude Haiku</p>
             </a>
           </li>
-          <li data-block="pixel" data-fast data-name="project/code-share" data-cat="web">
-            <a class="project" href="https://code-share-beige.vercel.app" target="_blank" rel="noopener">
-              <div class="shot"><img src="./assets/images/projects/Code-Share.png" alt="Code Share" loading="lazy"></div>
-              <div class="project-body"><h3>Code Share</h3><span class="badge badge--live">live</span></div>
-              <p>Minimalist code sharing</p>
-            </a>
-          </li>
-          <li data-block="pixel" data-fast data-name="project/job-applier" data-cat="web">
-            <a class="project" href="https://github.com/Sourav19o7/Job-Applier" target="_blank" rel="noopener">
-              <div class="shot"><img src="./assets/images/projects/Job-Applier.png" alt="Job Applier" loading="lazy"></div>
-              <div class="project-body"><h3>Job Applier</h3><span class="badge">repo</span></div>
-              <p>Automated job-application tool</p>
-            </a>
-          </li>
-          <li data-block="pixel" data-fast data-name="project/solo-levelling" data-cat="web">
-            <a class="project" href="https://solo-levelling.vercel.app" target="_blank" rel="noopener">
-              <div class="shot"><img src="./assets/images/projects/Solo-levelling.png" alt="Solo Levelling" loading="lazy"></div>
-              <div class="project-body"><h3>Solo Levelling</h3><span class="badge badge--live">live</span></div>
-              <p>Personality quiz app</p>
+          <li data-block="pixel" data-fast data-name="project/butters-bf" data-cat="ai">
+            <a class="project" href="https://github.com/Sourav19o7/butters-bf" target="_blank" rel="noopener">
+              <div class="shot"><img src="./assets/images/projects/butters-bf.webp" alt="Butters BF" loading="lazy"></div>
+              <div class="project-body"><h3>Butters BF</h3><span class="badge">repo</span></div>
+              <p>Real-time dog behavior vision AI</p>
             </a>
           </li>
 
@@ -866,7 +923,8 @@
     </div>
   </footer>
 
-  <script src="./assets/js/script.js?v=7" defer></script>
+  <script src="./assets/js/script.js?v=9" defer></script>
+  <script src="./assets/js/theme.js?v=1" defer></script>
 </body>
 
 </html>

@@ -26,9 +26,16 @@
   const form = $('[data-form]');
   const formBtn = $('[data-form-btn]');
   if (form) {
-    $$('[data-form-input]', form).forEach(input => input.addEventListener('input', () => {
+    const inputs = $$('[data-form-input]', form);
+    inputs.forEach(input => input.addEventListener('input', () => {
       formBtn.disabled = !form.checkValidity();
     }));
+    form.addEventListener('submit', () => {
+      inputs.forEach(input => { input.value = input.value.trim(); });
+      form.elements.email.value = form.elements.email.value.toLowerCase();
+      formBtn.textContent = 'Sending…';
+      formBtn.disabled = true;
+    });
   }
 
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -164,12 +171,28 @@
 
   const portrait = $('.portrait');
   const heroEl = $('#hero');
-  if (portrait && heroEl && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  if (portrait && heroEl && !reduceMotion) {
+    const target = { x: 0, y: 0 };
+    const pos = { x: 0, y: 0 };
+    const vel = { x: 0, y: 0 };
+    let raf = 0;
+    const settle = () => {
+      let moving = false;
+      ['x', 'y'].forEach(k => {
+        vel[k] = (vel[k] + (target[k] - pos[k]) * 0.09) * 0.82;
+        pos[k] += vel[k];
+        if (Math.abs(vel[k]) > 0.0004 || Math.abs(target[k] - pos[k]) > 0.0004) moving = true;
+      });
+      portrait.style.setProperty('--px', pos.x.toFixed(4));
+      portrait.style.setProperty('--py', pos.y.toFixed(4));
+      raf = moving ? requestAnimationFrame(settle) : 0;
+    };
+    const aim = (x, y) => { target.x = x; target.y = y; if (!raf) raf = requestAnimationFrame(settle); };
     heroEl.addEventListener('pointermove', e => {
       const r = heroEl.getBoundingClientRect();
-      portrait.style.setProperty('--px', ((e.clientX - r.left) / r.width - 0.5).toFixed(3));
-      portrait.style.setProperty('--py', ((e.clientY - r.top) / r.height - 0.5).toFixed(3));
+      aim((e.clientX - r.left) / r.width - 0.5, (e.clientY - r.top) / r.height - 0.5);
     });
+    heroEl.addEventListener('pointerleave', () => aim(0, 0));
   }
 
   const progress = $('[data-progress]');
@@ -814,6 +837,10 @@
     zones.forEach(z => zoneIO.observe(z));
     $$('[data-block]').forEach(b => blockIO.observe(b));
     state.t0 = performance.now();
+    let recent = false;
+    try { recent = Date.now() - Number(localStorage.getItem('sd-built') || 0) < 30 * 60 * 1000; } catch (e) { /* storage unavailable */ }
+    if (recent) finishAll();
+    try { localStorage.setItem('sd-built', String(Date.now())); } catch (e) { /* storage unavailable */ }
   }
 
   boot().catch(err => {
