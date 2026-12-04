@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./assets/css/style.css?v=4">
+  <link rel="stylesheet" href="./assets/css/style.css?v=8">
   <noscript><style>.js-build [data-block] > *{visibility:visible!important;opacity:1!important}</style></noscript>
 </head>
 
@@ -101,10 +101,15 @@
 
         <aside class="hero-side">
           <div class="slot" data-slot>
-            <figure class="frame" data-drag data-name="img.avatar">
-              <img src="./assets/images/my-avatar.png" alt="Portrait of Sourav Dey" width="200" height="196">
+            <figure class="frame" data-drag data-name="img.portrait">
+              <span class="p-stage" aria-hidden="true"></span>
+              <div class="portrait">
+                <i class="p-neon p-lime" aria-hidden="true"></i>
+                <i class="p-neon p-cyan" aria-hidden="true"></i>
+                <img src="./assets/images/sourav-portrait.webp" alt="Portrait of Sourav Dey" width="800" height="900" fetchpriority="high">
+              </div>
               <i class="h h-tl"></i><i class="h h-tr"></i><i class="h h-bl"></i><i class="h h-br"></i>
-              <figcaption class="frame-dim">my-avatar.png · 200 × 196</figcaption>
+              <figcaption class="frame-dim">sourav-portrait.webp · 800 × 900</figcaption>
             </figure>
           </div>
 
@@ -830,7 +835,7 @@
     </div>
   </footer>
 
-  <script src="./assets/js/script.js?v=3" defer></script>
+  <script src="./assets/js/script.js?v=5" defer></script>
 </body>
 
 </html>

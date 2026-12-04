@@ -289,9 +289,8 @@ code, time { font-family: var(--font-mono); }
 
 .slot {
   position: relative;
-  width: min(232px, 60%);
-  aspect-ratio: 200 / 196;
-  border-radius: 20px;
+  width: min(100%, 360px);
+  aspect-ratio: 800 / 900;
   justify-self: end;
 }
 
@@ -299,11 +298,69 @@ code, time { font-family: var(--font-mono); }
   position: relative;
   width: 100%;
   height: 100%;
-  border-radius: 20px;
-  background: var(--panel-2);
-  box-shadow: 0 0 0 1px var(--line-2);
+  cursor: grab;
 }
-.frame img { width: 100%; height: 100%; object-fit: cover; border-radius: 20px; }
+
+.p-stage { position: absolute; inset: 0; pointer-events: none; }
+.p-stage::before {
+  content: '';
+  position: absolute;
+  inset: 4% 2% 0;
+  border-radius: 50%;
+  border: 1.5px solid rgba(200, 255, 61, 0.55);
+  box-shadow: 0 0 40px rgba(200, 255, 61, 0.18), inset 0 0 60px rgba(200, 255, 61, 0.08);
+  background:
+    radial-gradient(circle at 50% 40%, rgba(200, 255, 61, 0.14), transparent 62%),
+    radial-gradient(circle, rgba(233, 237, 233, 0.16) 1px, transparent 1.6px) 0 0 / 14px 14px;
+  -webkit-mask: linear-gradient(#000 70%, transparent 98%);
+  mask: linear-gradient(#000 70%, transparent 98%);
+}
+.p-stage::after {
+  content: '';
+  position: absolute;
+  left: -6%;
+  right: -6%;
+  bottom: 9%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--forge) 18%, var(--forge) 82%, transparent);
+  box-shadow: 0 0 14px 1px rgba(200, 255, 61, 0.6);
+  opacity: 0.7;
+}
+
+.portrait { position: absolute; inset: 0; --px: 0; --py: 0; }
+.portrait img {
+  position: relative;
+  z-index: 2;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+.p-neon {
+  position: absolute;
+  inset: 0;
+  background: var(--c);
+  -webkit-mask: url(../images/sourav-portrait.webp) center / contain no-repeat, linear-gradient(#000 58%, transparent 80%);
+  -webkit-mask-composite: source-in;
+  mask: url(../images/sourav-portrait.webp) center / contain no-repeat, linear-gradient(#000 58%, transparent 80%);
+  mask-composite: intersect;
+  transition: translate 0.25s var(--ease);
+}
+.p-lime {
+  --c: var(--forge);
+  z-index: 0;
+  translate: calc(-6px + var(--px) * -9px) calc(4px + var(--py) * -7px);
+  filter: drop-shadow(0 0 16px rgba(200, 255, 61, 0.65));
+}
+.p-cyan {
+  --c: var(--pixel);
+  z-index: 1;
+  translate: calc(6px + var(--px) * 9px) calc(-3px + var(--py) * 7px);
+  mix-blend-mode: screen;
+  opacity: 0.9;
+}
 
 .h {
   position: absolute;
@@ -320,7 +377,7 @@ code, time { font-family: var(--font-mono); }
 .h-bl { bottom: -5px; left: -5px; }
 .h-br { bottom: -5px; right: -5px; }
 .frame:hover .h, .frame.is-held .h { opacity: 1; }
-.frame.is-held { box-shadow: 0 0 0 1.5px var(--pixel), 0 30px 60px -20px rgba(0, 0, 0, 0.7); }
+.frame.is-held { filter: drop-shadow(0 30px 40px rgba(0, 0, 0, 0.7)); }
 
 .frame-dim {
   position: absolute;
@@ -557,7 +614,7 @@ mark.is-picked { background: rgba(255, 197, 61, 0.2); color: #fff; box-shadow: i
   transform: translate(var(--dx, min(230px, 24vw)), var(--dy, -130px)) rotate(var(--rot, 7deg)) scale(var(--sc, 0.88));
   z-index: 3;
 }
-.js-build .slot:not(.is-filled) { outline: 1px dashed rgba(233, 237, 233, 0.28); outline-offset: -1px; background: repeating-linear-gradient(135deg, rgba(233, 237, 233, 0.04) 0 7px, transparent 7px 14px); }
+.js-build .slot:not(.is-filled) { outline: 1px dashed rgba(233, 237, 233, 0.28); outline-offset: -1px; border-radius: 20px; background: repeating-linear-gradient(135deg, rgba(233, 237, 233, 0.04) 0 7px, transparent 7px 14px); }
 .js-build .frame.is-dropped { animation: drop 0.4s var(--ease); }
 .js-build .frame.is-dropped .h { animation: handles 2.4s ease-out; }
 .js-build .frame.is-dropped .frame-dim { animation: handles 2.4s ease-out; }
@@ -759,7 +816,7 @@ mark.is-picked { background: rgba(255, 197, 61, 0.2); color: #fff; box-shadow: i
   .topnav { display: none; }
   .hero-grid, .about-grid, .contact-grid { grid-template-columns: 1fr; }
   .hero-side { grid-template-columns: 1fr; }
-  .slot { justify-self: start; }
+  .slot { justify-self: center; width: min(86%, 360px); }
   .steps { grid-template-columns: 1fr; }
 }
 

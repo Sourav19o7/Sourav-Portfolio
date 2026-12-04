@@ -162,6 +162,16 @@
     });
   });
 
+  const portrait = $('.portrait');
+  const heroEl = $('#hero');
+  if (portrait && heroEl && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    heroEl.addEventListener('pointermove', e => {
+      const r = heroEl.getBoundingClientRect();
+      portrait.style.setProperty('--px', ((e.clientX - r.left) / r.width - 0.5).toFixed(3));
+      portrait.style.setProperty('--py', ((e.clientY - r.top) / r.height - 0.5).toFixed(3));
+    });
+  }
+
   const progress = $('[data-progress]');
   const navLinks = $$('.topnav a');
   const spy = new IntersectionObserver(entries => {
@@ -531,14 +541,14 @@
     if (fig.classList.contains('is-dropped')) return;
     const center = () => { const r = fig.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; };
     const home = () => { const r = slot.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; };
-    a.status('grabbing img.avatar');
+    a.status('grabbing img.portrait');
     await a.moveTo(center);
-    a.select(fig, 'img.avatar');
+    a.select(fig, 'img.portrait');
     a.ripple();
     fig.classList.add('is-held');
     const grab = { x: a.x - center().x, y: a.y - center().y };
     const d0 = Math.hypot(center().x - home().x, center().y - home().y) || 1;
-    a.status('dragging img.avatar');
+    a.status('dragging img.portrait');
     a.hook = () => {
       const h = home();
       const dx = a.x - grab.x - h.x;
@@ -553,7 +563,7 @@
     a.hook = null;
     dropAvatar();
     a.ripple();
-    log(a, '+ img.avatar (200 × 196)');
+    log(a, '+ img.portrait (800 × 900)');
     await a.wait(700);
     a.deselect();
   }
